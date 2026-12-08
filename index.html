@@ -277,8 +277,7 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
 .bag-hd h2{-webkit-text-stroke:.055em currentColor;paint-order:stroke fill;letter-spacing:.1em}
 /* ---------- 和の飾りイラスト ---------- */
 .dk{position:absolute;pointer-events:none;background:no-repeat center/contain;z-index:0}
-.dk-matsu,.dk-matsu-g{background-image:url(img/deco/matsu.svg);aspect-ratio:100/66}
-.dk-corner{background-image:url(img/deco/corner.svg);aspect-ratio:320/200}
+.dk-matsu,.dk-matsu-g{background-image:url(img/deco/ai_pine.png);aspect-ratio:392/275}
 .dk-kasumi{background-image:url(img/deco/kasumi.svg);aspect-ratio:160/50}
 .dk-hishi{background-image:url(img/deco/uroko.svg);aspect-ratio:60/26}
 .dk-ume{background-image:url(img/deco/ume.svg);aspect-ratio:1}
@@ -294,14 +293,14 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
   .side-deco{display:block;position:fixed;z-index:1;pointer-events:none}
   .sd-l{left:0;bottom:24px;width:calc((100vw - 480px)/2 - 30px);max-width:340px}
   .sd-r{right:0;bottom:24px;width:calc((100vw - 480px)/2 - 30px);max-width:340px}
-  .sd-l .dk,.sd-r .dk{position:absolute}
+  .sd-l img,.sd-r img{position:absolute;height:auto}
 }
 </style>
 </head>
 <body>
 <canvas id="kira" aria-hidden="true"></canvas>
-<div class="side-deco sd-l" aria-hidden="true"><i class="dk dk-corner" style="left:4%;bottom:0;width:92%"></i></div>
-<div class="side-deco sd-r" aria-hidden="true"><i class="dk dk-corner" style="right:4%;bottom:0;width:92%;transform:scaleX(-1)"></i></div>
+<div class="side-deco sd-l" aria-hidden="true"><img src="img/deco/ai_kasumi.png" alt="" style="left:2%;bottom:96px;width:64%"><img src="img/deco/ai_fan.png" alt="" style="left:36%;bottom:26px;width:50%"><img src="img/deco/ai_pine.png" alt="" style="left:0;bottom:6px;width:44%"><img src="img/deco/ai_tsubaki.png" alt="" style="left:68%;bottom:0;width:30%"></div>
+<div class="side-deco sd-r" aria-hidden="true"><img src="img/deco/ai_kasumi.png" alt="" style="right:2%;bottom:100px;width:62%;transform:scaleX(-1)"><img src="img/deco/ai_ume.png" alt="" style="right:46%;bottom:0;width:40%"><img src="img/deco/ai_pine.png" alt="" style="right:0;bottom:6px;width:46%"></div>
 <!-- PC side panels -->
 <aside class="side side-l" aria-label="カウントダウン">
   <svg class="side-hitsuji" viewBox="0 0 240 200" aria-hidden="true"><defs><path id="arcT" d="M22,132 A98,98 0 0 1 218,132"/></defs><text><textPath href="#arcT" startOffset="50%" text-anchor="middle">ファスティングで、すこやかな一年を</textPath></text><image href="img/deco/hitsuji.svg" x="54" y="62" width="132" height="110"/></svg>
