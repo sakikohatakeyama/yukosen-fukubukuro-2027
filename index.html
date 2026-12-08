@@ -218,6 +218,7 @@ a{color:inherit;text-decoration:none}
   .side-r .side-ttl{font-family:"Jost",sans-serif;font-weight:700;letter-spacing:.3em;color:var(--gold);font-size:15px}
   .side-date{font-size:19px;color:var(--brown);line-height:1.35;margin-top:4px;letter-spacing:.07em}
   .side-date small{font-size:12px}
+  .side-hitsuji{display:block;width:170px;margin:0 auto 14px;background:url(img/deco/hitsuji.svg) no-repeat center/contain;aspect-ratio:120/100}
   .side .cd{margin-top:12px;background:var(--red);color:#fff;border-radius:8px;padding:10px 4px 12px}
   .side .cd-t{gap:2px;font-size:11px}
   .side .cd-t b{font-size:19px}
@@ -298,9 +299,10 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
 <body>
 <canvas id="kira" aria-hidden="true"></canvas>
 <div class="side-deco sd-l" aria-hidden="true"><i class="dk dk-kasumi" style="left:4%;bottom:14px;width:70%"></i><i class="dk dk-matsu" style="left:10%;bottom:44px;width:40%"></i><i class="dk dk-ume" style="left:58%;bottom:60px;width:16%"></i><i class="dk dk-kira" style="left:76%;bottom:110px;width:9%"></i></div>
-<div class="side-deco sd-r" aria-hidden="true"><i class="dk dk-sei-gold" style="right:4%;bottom:0;width:40%"></i><i class="dk dk-hitsuji" style="right:40%;bottom:6px;width:46%"></i><i class="dk dk-kira" style="right:12%;bottom:120px;width:9%"></i></div>
+<div class="side-deco sd-r" aria-hidden="true"><i class="dk dk-sei-gold" style="right:4%;bottom:0;width:40%"></i><i class="dk dk-matsu" style="right:44%;bottom:4px;width:40%"></i><i class="dk dk-ume" style="right:46%;bottom:74px;width:14%"></i><i class="dk dk-kira" style="right:12%;bottom:120px;width:9%"></i></div>
 <!-- PC side panels -->
 <aside class="side side-l" aria-label="カウントダウン">
+  <i class="dk-hitsuji side-hitsuji" aria-hidden="true"></i>
   <div class="side-box">
     <p class="side-ttl">期間限定販売！</p>
     <p class="side-date num">2027年1月15日<small>(金)</small><br>23:59<small>まで</small></p>
@@ -619,7 +621,7 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
   function size(){W=innerWidth;H=innerHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0)}
   function mk(top){return{x:Math.random()*W,y:top?Math.random()*H:-20,s:6+Math.random()*9,vy:.5+Math.random()*1.1,vx:-.3+Math.random()*.6,a:Math.random()*6.28,va:-.06+Math.random()*.12,ph:Math.random()*6.28,k:0,col:cols[Math.random()*cols.length|0]}}
   size();addEventListener('resize',size);
-  for(var i=0;i<130;i++)P.push(mk(true));
+  for(var i=0;i<80;i++)P.push(mk(true));
   function draw(){
     if(innerWidth<751){requestAnimationFrame(draw);return}
     x.clearRect(0,0,W,H);
