@@ -8,7 +8,7 @@
 <title>優光泉 福袋2027</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Noto+Sans+JP:wght@400;500;700;900&family=Roboto:wght@500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Noto+Sans+JP:wght@400;500;700;900&family=Jost:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
   --red:#c42a1f; --red-d:#9e1c14; --gold:#c9a45a; --gold-l:#f1e2bd;
@@ -21,7 +21,7 @@ img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
 .sp{display:inline}
 .wrap{max-width:480px;margin:0 auto;background:var(--cream);overflow:hidden;overflow:clip;position:relative;z-index:1}
-.num{font-family:"Roboto","Noto Sans JP",sans-serif;font-weight:700;letter-spacing:-.01em}
+.num{font-family:"Jost","Noto Sans JP",sans-serif;font-weight:700;letter-spacing:-.01em}
 
 /* ---------- FV ---------- */
 .fv{background:#c0140e}
@@ -31,7 +31,7 @@ a{color:inherit;text-decoration:none}
 .fv-badge small{font-size:3.6cqw;font-weight:700}
 .fv-badge b{font-size:10cqw;letter-spacing:.04em;margin-right:-.04em}
 .fv-badge b i{font-style:normal;font-size:5cqw}
-.fv-badge span{font-size:5.4cqw;font-weight:900;font-family:"Roboto",sans-serif}
+.fv-badge span{font-size:5.4cqw;font-weight:900;font-family:"Jost",sans-serif}
 .fv-bag{position:absolute;left:8%;right:8%;top:81.5%;display:flex;flex-direction:column;align-items:center;text-align:center}
 .fv-bag-lead{align-self:flex-start;width:auto;text-align:left;font-size:6.2cqw;font-weight:700;color:#5a2e12;letter-spacing:.02em;line-height:1.3}
 .fv-prices{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6cqw;width:100%;margin-top:2.6cqw}
@@ -113,13 +113,11 @@ a{color:inherit;text-decoration:none}
 .pr-was s{margin-left:8px;text-decoration:none;position:relative;display:inline-block}
 .pr-was s::after{content:"";position:absolute;left:-3px;right:-3px;top:52%;height:2px;background:var(--red)}
 .pr-was .num{font-size:22px}
-.pr-off{display:inline-block;margin-top:8px;background:var(--red);color:#fff;font-size:16px;font-weight:700;line-height:1;padding:7px 18px 20px;clip-path:polygon(0 0,100% 0,100% 62%,50% 100%,0 62%)}
-.pr-off .num{font-size:28px}
 .pr-now{margin-top:8px;color:var(--red);line-height:1;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;column-gap:4px}
 .pr-now em{flex:0 0 100%;display:flex;justify-content:center;font-style:normal;margin-bottom:6px}
 .pr-now em{font-size:19px;font-weight:900;color:#fff}
-.pr-now em span{display:inline-block;background:linear-gradient(180deg,#e0b860,#b8893a);color:#fff;padding:5px 18px;border-radius:30px;letter-spacing:.06em;text-shadow:0 1px 2px rgba(90,50,0,.35)}
-.pr-now .num{font-size:62px;letter-spacing:-.02em;background:linear-gradient(transparent 68%,#ffe36b 68%,#ffe36b 92%,transparent 92%);padding:0 4px}
+.pr-now em>span{display:inline-block;background:linear-gradient(180deg,#e0b860,#b8893a);color:#fff;padding:5px 18px;border-radius:30px;letter-spacing:.06em;text-shadow:0 1px 2px rgba(90,50,0,.35)}
+.pr-now>.num{font-size:62px;letter-spacing:-.02em;background:linear-gradient(transparent 68%,#ffe36b 68%,#ffe36b 92%,transparent 92%);padding:0 4px}
 .pr-now small{font-size:26px;font-weight:900;padding-bottom:6px}
 .pr-now sup{font-size:12px;color:var(--ink);align-self:flex-end;padding-bottom:8px}
 .cta{display:flex;align-items:center;justify-content:center;gap:12px;margin:18px auto 0;max-width:380px;background:var(--red);color:#fff;font-weight:700;font-size:16px;letter-spacing:.06em;border-radius:40px;padding:14px 12px;box-shadow:0 4px 0 var(--red-d)}
@@ -184,7 +182,7 @@ a{color:inherit;text-decoration:none}
 .hb[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 .spmenu{position:fixed;top:52px;left:0;right:0;max-width:480px;margin:0 auto;z-index:59;background:#fff;box-shadow:0 10px 24px rgba(60,10,5,.3);padding:6px 16px 18px;display:none;max-height:calc(100vh - 52px);overflow:auto}
 .spmenu.open{display:block}
-.spmenu-ttl{font-family:"Roboto",sans-serif;font-weight:700;letter-spacing:.3em;color:var(--gold);font-size:13px;text-align:center;padding:6px 0}
+.spmenu-ttl{font-family:"Jost",sans-serif;font-weight:700;letter-spacing:.3em;color:var(--gold);font-size:13px;text-align:center;padding:6px 0}
 .spmenu li,.side-menu li{list-style:none;border-bottom:1px solid var(--line)}
 .spmenu li a,.side-menu li a{display:flex;align-items:center;justify-content:space-between;padding:12px 4px;font-weight:700;color:var(--brown);font-size:15px}
 .spmenu li a::after,.side-menu li a::after{content:"";width:7px;height:7px;border-top:2px solid var(--red);border-right:2px solid var(--red);transform:rotate(45deg);flex:none}
@@ -217,12 +215,12 @@ a{color:inherit;text-decoration:none}
   .side-r{left:auto;right:calc((100vw - 480px)/4 - 118px)}
   .side-box{background:#fff;border-radius:12px;padding:18px 16px;box-shadow:0 0 0 3px #d9b268,0 8px 24px rgba(60,10,5,.35);text-align:center}
   .side-ttl{color:var(--red);font-size:18px}
-  .side-r .side-ttl{font-family:"Roboto",sans-serif;font-weight:700;letter-spacing:.3em;color:var(--gold);font-size:15px}
+  .side-r .side-ttl{font-family:"Jost",sans-serif;font-weight:700;letter-spacing:.3em;color:var(--gold);font-size:15px}
   .side-date{font-size:19px;color:var(--brown);line-height:1.35;margin-top:4px;letter-spacing:.07em}
   .side-date small{font-size:12px}
   .side .cd{margin-top:12px;background:var(--red);color:#fff;border-radius:8px;padding:10px 4px 12px}
   .side .cd-t{gap:2px;font-size:11px}
-  .side .cd-t b{font-size:21px}
+  .side .cd-t b{font-size:19px}
   .side-menu{text-align:left;margin-top:4px}
   .side-menu li a{font-size:14px;padding:10px 2px}
 }
@@ -253,8 +251,15 @@ a{color:inherit;text-decoration:none}
 h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,.pr-now em,.cnm,.bnav span,.fv-prices span,.fv-bag-lead,.side-ttl{font-family:"BIZ UDPGothic","Noto Sans JP",sans-serif;font-weight:700;letter-spacing:.04em}
 .cnm small,.it h4 small{font-weight:700}
 .lt-pr,.pr-now small,.cmp tr.sum td,.fv-prices b small,.bnav b{font-family:"BIZ UDPGothic","Noto Sans JP",sans-serif;font-weight:700}
-.lt-pr .num,.pr-was .num,.pr-off .num,.pr-now .num,.cmp tr.sum td b,.fv-prices b,.bnav b.num{font-family:"Roboto","Noto Sans JP",sans-serif;font-weight:700;-webkit-text-stroke:.03em currentColor;paint-order:stroke fill;letter-spacing:.03em!important}
+.lt-pr .num,.pr-was .num,.pr-off .num,.pr-now>.num,.cmp tr.sum td b,.fv-prices b,.bnav b.num{font-family:"Jost","Noto Sans JP",sans-serif;font-weight:700;-webkit-text-stroke:.03em currentColor;paint-order:stroke fill;letter-spacing:.03em!important}
 .fv-bag .fv-bag-lead{font-family:"BIZ UDPGothic","Noto Sans JP",sans-serif;font-weight:700;letter-spacing:-.02em}
+.fv-prices b{font-size:5.7cqw;white-space:nowrap;letter-spacing:0!important}
+.cmp tr.sum td b{font-size:min(16px,4.2vw);letter-spacing:0!important}
+.pr-now em{align-items:center;gap:10px}
+.off-ic{flex:none;width:min(118px,30vw);aspect-ratio:3/2;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 120 80%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%220%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23e2382b%22/%3E%3Cstop offset=%221%22 stop-color=%22%23b5140d%22/%3E%3C/linearGradient%3E%3ClinearGradient id=%22k%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%220%22%3E%3Cstop offset=%220%22 stop-color=%22%23c99536%22/%3E%3Cstop offset=%22.5%22 stop-color=%22%23f6dc8c%22/%3E%3Cstop offset=%221%22 stop-color=%22%23c99536%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d=%22M0.2,46.1 A66,66 0 0 1 119.8,46.1 L76.3,66.4 A18,18 0 0 0 43.7,66.4 Z%22 fill=%22url%28%23g%29%22 stroke=%22url%28%23k%29%22 stroke-width=%223%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M5.6,48.6 A60,60 0 0 1 114.4,48.6%22 fill=%22none%22 stroke=%22url%28%23k%29%22 stroke-width=%221.5%22/%3E%3Cg stroke=%22%23f3d27a%22 stroke-opacity=%22.35%22 stroke-width=%221%22%3E%3Cline x1=%2245.8%22 y1=%2262.9%22 x2=%228.8%22 y2=%2234.0%22/%3E%3Cline x1=%2248.7%22 y1=%2260.0%22 x2=%2219.1%22 y2=%2223.5%22/%3E%3Cline x1=%2252.1%22 y1=%2257.8%22 x2=%2231.5%22 y2=%2215.6%22/%3E%3Cline x1=%2256.0%22 y1=%2256.5%22 x2=%2245.4%22 y2=%2210.7%22/%3E%3Cline x1=%2260.0%22 y1=%2256.0%22 x2=%2260.0%22 y2=%229.0%22/%3E%3Cline x1=%2264.0%22 y1=%2256.5%22 x2=%2274.6%22 y2=%2210.7%22/%3E%3Cline x1=%2267.9%22 y1=%2257.8%22 x2=%2288.5%22 y2=%2215.6%22/%3E%3Cline x1=%2271.3%22 y1=%2260.0%22 x2=%22100.9%22 y2=%2223.5%22/%3E%3Cline x1=%2274.2%22 y1=%2262.9%22 x2=%22111.2%22 y2=%2234.0%22/%3E%3C/g%3E%3Ccircle cx=%2260%22 cy=%2272%22 r=%224%22 fill=%22url%28%23k%29%22/%3E%3C/svg%3E") no-repeat center/contain;color:#fff;font-style:normal;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:14px;line-height:.95;font-family:"Jost",sans-serif;font-weight:700;font-size:12px;letter-spacing:.08em;text-shadow:0 1px 1px rgba(90,0,0,.4);filter:drop-shadow(0 2px 2px rgba(90,30,0,.25))}
+.off-ic b{font-size:27px;letter-spacing:.02em;-webkit-text-stroke:0}
+.off-ic span{font-size:15px}
+.cd-t span{white-space:nowrap}
 </style>
 </head>
 <body>
@@ -352,8 +357,7 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
   </div>
   <div class="pr">
     <p class="pr-was">通常価格<s><span class="num">55,000</span>円以上分</s></p>
-    <p class="pr-off"><span class="num">40</span>%OFF</p>
-    <p class="pr-now"><em><span>豪華17点セット</span></em><span class="num">33,000</span><small>円</small><sup>(税込)</sup></p>
+    <p class="pr-now"><em><span>豪華17点セット</span><i class="off-ic"><span><b class="num">40</b>%</span>OFF</i></em><span class="num">33,000</span><small>円</small><sup>(税込)</sup></p>
   </div>
   <a class="cta" href="https://item.rakuten.co.jp/danjiki-dojo/2021f_3/">福袋ゴールドを購入する</a>
   <div class="contents">
@@ -412,8 +416,7 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
   </div>
   <div class="pr">
     <p class="pr-was">通常価格<s><span class="num">35,000</span>円以上分</s></p>
-    <p class="pr-off"><span class="num">31</span>%OFF</p>
-    <p class="pr-now"><em><span>豪華11点セット</span></em><span class="num">25,000</span><small>円</small><sup>(税込)</sup></p>
+    <p class="pr-now"><em><span>豪華11点セット</span><i class="off-ic"><span><b class="num">31</b>%</span>OFF</i></em><span class="num">25,000</span><small>円</small><sup>(税込)</sup></p>
   </div>
   <a class="cta" href="https://item.rakuten.co.jp/danjiki-dojo/2021f_2/">福袋シルバーを購入する</a>
   <div class="contents">
@@ -462,8 +465,7 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
   </div>
   <div class="pr">
     <p class="pr-was">通常価格<s><span class="num">21,000</span>円以上分</s></p>
-    <p class="pr-off"><span class="num">22</span>%OFF</p>
-    <p class="pr-now"><em><span>豪華7点セット</span></em><span class="num">17,000</span><small>円</small><sup>(税込)</sup></p>
+    <p class="pr-now"><em><span>豪華7点セット</span><i class="off-ic"><span><b class="num">22</b>%</span>OFF</i></em><span class="num">17,000</span><small>円</small><sup>(税込)</sup></p>
   </div>
   <a class="cta" href="https://item.rakuten.co.jp/danjiki-dojo/2021f_1/">福袋ブロンズを購入する</a>
   <div class="contents">
