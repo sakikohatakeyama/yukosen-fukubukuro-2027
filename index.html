@@ -260,6 +260,17 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
 .off-ic b{font-size:27px;letter-spacing:.02em;-webkit-text-stroke:0}
 .off-ic span{font-size:15px}
 .cd-t span{white-space:nowrap}
+/* ---------- 福袋ごとにボタン等の色を揃える／その他のボタンは赤 ---------- */
+#gold{--b1:#d6a84a;--b2:#a9781f;--bs:#7a5410}
+#silver{--b1:#a9b2bc;--b2:#77818c;--bs:#525b64}
+#bronze{--b1:#c4804f;--b2:#8f4f2a;--bs:#64341a}
+.bag .cta,.bag .cta2{background:linear-gradient(180deg,var(--b1),var(--b2));box-shadow:0 4px 0 var(--bs);text-shadow:0 1px 2px rgba(0,0,0,.25)}
+.bag .contents-hd{background:linear-gradient(180deg,var(--b1),var(--b2))}
+.bag .contents-hd span{color:var(--b2)}
+.bag .pr-now em>span{background:linear-gradient(180deg,var(--b1),var(--b2))}
+.bag .bag-hd{border-color:var(--b1)}
+.bag .it-q{background:var(--b2)}
+.menu-top{background:var(--red);box-shadow:0 3px 0 var(--red-d)}
 </style>
 </head>
 <body>
