@@ -210,12 +210,13 @@ span.cm{display:inline!important;font-size:.72em!important;margin:0 .02em!import
 /* PC side panels */
 .side{display:none}
 @media (min-width:1000px){
+  .wrap{zoom:1.12}
   .hb,.spmenu{display:none!important}
   .fv-term .cd{display:none}
-  .side{display:block;position:fixed;top:50%;transform:translateY(-50%);width:236px;z-index:40;left:calc((100vw - 480px)/4 - 118px)}
+  .side{display:block;position:fixed;top:50%;transform:translateY(-50%);width:236px;z-index:40;left:calc((100vw - 538px)/4 - 118px)}
   @media (max-height:860px){.side-l{top:calc(50% + 10px);transform:translateY(-50%) scale(.84)}}
   .sdk{position:absolute;height:auto;pointer-events:none;z-index:2}
-  .side-r{left:auto;right:calc((100vw - 480px)/4 - 118px)}
+  .side-r{left:auto;right:calc((100vw - 538px)/4 - 118px)}
   .side-box{background:#fff;border-radius:12px;padding:18px 16px;box-shadow:0 0 0 3px #d9b268,0 8px 24px rgba(60,10,5,.35);text-align:center}
   .side-ttl{color:var(--red);font-size:18px}
   .side-r .side-ttl{font-family:"Jost",sans-serif;font-weight:700;letter-spacing:.3em;color:var(--gold);font-size:15px}
@@ -294,10 +295,10 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
 .side-deco{display:none}
 @media (min-width:1000px){
   .side-deco{display:block;position:fixed;z-index:1;pointer-events:none}
-  .sd-l{left:0;bottom:24px;width:calc((100vw - 480px)/2 - 30px);max-width:340px}
-  .sd-r{right:0;bottom:24px;width:calc((100vw - 480px)/2 - 30px);max-width:340px}
-  .sd-lt{left:0;top:84px;width:calc((100vw - 480px)/2 - 30px);max-width:340px}
-  .sd-rt{right:0;top:84px;width:calc((100vw - 480px)/2 - 30px);max-width:340px}
+  .sd-l{left:0;bottom:24px;width:calc((100vw - 538px)/2 - 30px);max-width:340px}
+  .sd-r{right:0;bottom:24px;width:calc((100vw - 538px)/2 - 30px);max-width:340px}
+  .sd-lt{left:0;top:84px;width:calc((100vw - 538px)/2 - 30px);max-width:340px}
+  .sd-rt{right:0;top:84px;width:calc((100vw - 538px)/2 - 30px);max-width:340px}
   .side-deco img{position:absolute;height:auto}
 }
 </style>
@@ -552,15 +553,6 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
   </div>
 </section>
 
-<!-- THANKS -->
-<section class="thanks">
-  <i class="dk dk-ume" style="left:32px;top:20px;width:32px"></i><i class="dk dk-hishi" style="left:70px;top:34px;width:38px"></i><i class="dk dk-matsu" style="right:30px;top:18px;width:70px"></i>
-  <p style="font-size:13px;font-weight:400">＼ ここまで見てくださってありがとうございます！ ／</p>
-  <p style="margin-top:10px">優光泉は、今年も<em>あなた</em>の<br><em>健康</em>と<em>笑顔</em>を応援します！</p>
-  <p style="margin-top:14px">2027年も、一緒に<br>Happyな一年を過ごしましょう</p>
-  <img src="img/bottles.jpg" alt="優光泉 4種のボトル" loading="lazy">
-</section>
-
 <!-- NOTICE -->
 <section class="sec notice" id="notice">
   <i class="dk dk-kasumi" style="left:30px;top:24px;width:84px"></i><i class="dk dk-ume" style="right:62px;top:14px;width:30px"></i><i class="dk dk-kira" style="right:36px;top:42px;width:16px"></i>
@@ -570,6 +562,15 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
   <div class="nbox"><h3>お届けについて</h3><div class="bd">福袋商品の年内発送は…<br><span class="em">2026年12月30日(水)12:00まで</span>に<br>ご注文いただいた商品までとなります。<p class="s">※2026年12月30日(水)12:00以降にご注文いただいた福袋商品は、2027年1月5日(火)から順次発送のお手続きをさせていただきます。</p></div></div>
   <div class="nbox"><h3>お支払い方法について</h3><div class="bd">クレジットカード決済、Amazon Pay、代金引換、コンビニ後払い（SCORE）からお選びいただけます。</div></div>
   <div class="nbox"><h3>年末年始休業について</h3><div class="bd"><span class="em">2026年12月27日(日)〜2027年1月4日(月)</span>を年末年始休業とさせていただきます。<p class="s">※12月30日(水)につきましては、商品発送のみいたします。<br>12月26日(土)18時以降にいただきましたお問い合わせへのご返信、12月30日(水)12時以降にいただきましたご注文商品の発送につきましては、2027年1月5日(火)より順次ご対応して参ります。</p></div></div>
+</section>
+
+<!-- THANKS -->
+<section class="thanks">
+  <i class="dk dk-ume" style="left:32px;top:20px;width:32px"></i><i class="dk dk-hishi" style="left:70px;top:34px;width:38px"></i><i class="dk dk-matsu" style="right:30px;top:18px;width:70px"></i>
+  <p style="font-size:13px;font-weight:400">＼ ここまで見てくださってありがとうございます！ ／</p>
+  <p style="margin-top:10px">優光泉は、今年も<em>あなた</em>の<br><em>健康</em>と<em>笑顔</em>を応援します！</p>
+  <p style="margin-top:14px">2027年も、一緒に<br>Happyな一年を過ごしましょう</p>
+  <img src="img/bottles.jpg" alt="優光泉 4種のボトル" loading="lazy">
 </section>
 
 <p class="foot">© 優光泉</p>
