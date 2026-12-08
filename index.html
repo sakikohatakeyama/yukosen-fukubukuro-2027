@@ -16,7 +16,7 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:64px}
-body{background-color:#d42a1d;color:var(--ink);font-family:"BIZ UDPGothic","Noto Sans JP",sans-serif;line-height:1.7;-webkit-text-size-adjust:100%;padding-bottom:56px}
+body{background-color:#d42a1d;color:var(--ink);font-family:"BIZ UDPGothic","Noto Sans JP",sans-serif;line-height:1.7;-webkit-text-size-adjust:100%}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
 .sp{display:inline}
@@ -166,12 +166,6 @@ a{color:inherit;text-decoration:none}
 .thanks img{margin:20px -16px 0;width:calc(100% + 32px);max-width:none}
 
 /* ---------- sticky bottom nav ---------- */
-.bnav{position:fixed;left:0;right:0;bottom:0;max-width:480px;margin:0 auto;z-index:50;background:rgba(90,50,32,.96);padding:5px 6px calc(5px + env(safe-area-inset-bottom));transform:translateY(110%);transition:transform .3s}
-.bnav.on{transform:none}
-.bnav ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
-.bnav a{display:flex;flex-direction:column;align-items:center;justify-content:center;background:#fff;border-radius:5px;line-height:1.2;padding:4px 0;border-top:3px solid var(--red)}
-.bnav span{font-size:11px;font-weight:700;color:var(--brown)}
-.bnav b{font-size:13px;color:var(--red)}
 
 .foot{text-align:center;font-size:12px;color:#7a6a5a;padding:24px 16px}
 
@@ -252,14 +246,9 @@ a{color:inherit;text-decoration:none}
   .spmenu li a:hover::after,.side-menu li a:hover::after{transform:translateX(4px) rotate(45deg)}
   .menu-top,.bnav a,.cta,.hd-logo{transition:transform .2s,box-shadow .2s,filter .2s}
   .menu-top:hover{transform:translateY(-2px);box-shadow:0 4px 10px rgba(60,20,10,.3)}
-  .bnav a:hover{transform:translateY(-2px);filter:brightness(1.04)}
   .hd-logo:hover{filter:brightness(1.08)}
 }
 .spmenu li a:active,.side-menu li a:active{background:var(--mb,#fbefe9)}
-/* 下のボタンも福袋の色 */
-.bnav li:nth-child(1) a{border-top-color:#c9a04a}.bnav li:nth-child(1) span{color:#a87b26}
-.bnav li:nth-child(2) a{border-top-color:#9aa3ad}.bnav li:nth-child(2) span{color:#6f7a86}
-.bnav li:nth-child(3) a{border-top-color:#b06a40}.bnav li:nth-child(3) span{color:#94502a}
 /* ---------- 太字：見出し・タイトル・金額 ---------- */
 h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,.pr-now em,.cnm,.bnav span,.fv-prices span,.fv-bag-lead,.side-ttl{font-family:"Zen Kaku Gothic New","Noto Sans JP",sans-serif;font-weight:700;letter-spacing:.04em}
 .cnm small,.it h4 small{font-weight:700}
@@ -550,21 +539,6 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
 <p class="foot">© 優光泉</p>
 </div>
 
-<!-- sticky nav -->
-<nav class="bnav" id="bnav" aria-label="福袋メニュー">
-  <ul>
-    <li><a href="#gold"><span>ゴールド</span><b class="num">33,000円</b></a></li>
-    <li><a href="#silver"><span>シルバー</span><b class="num">25,000円</b></a></li>
-    <li><a href="#bronze"><span>ブロンズ</span><b class="num">17,000円</b></a></li>
-  </ul>
-</nav>
-<script>
-(function(){
-  var nav=document.getElementById('bnav'), lu=document.getElementById('lineup');
-  function f(){ nav.classList.toggle('on', lu.getBoundingClientRect().top < 0); }
-  addEventListener('scroll',f,{passive:true}); f();
-})();
-</script>
 <script>
 (function(){
   var cds=document.querySelectorAll('.cd');
