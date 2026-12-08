@@ -107,18 +107,19 @@ a{color:inherit;text-decoration:none}
 .bag-lead{text-align:center;font-size:17px;font-weight:700;color:#fff;line-height:1.5;padding:0 12px 12px}
 .bag-photo img{width:100%}
 .pr{margin-top:16px;text-align:center}
-.pr-row{display:flex;align-items:stretch;justify-content:center}
-.pr-was{display:flex;flex-direction:column;justify-content:center;font-size:12px;color:var(--ink);padding:0 22px 0 8px;line-height:1.2}
-.pr-was small{font-size:11px;color:#7a6a5a}
+.pr-was{font-size:14px;color:var(--ink);font-weight:700;line-height:1.2}
+.pr-was s{margin-left:8px;text-decoration:none;position:relative;display:inline-block}
+.pr-was s::after{content:"";position:absolute;left:-3px;right:-3px;top:52%;height:2px;background:var(--red)}
 .pr-was .num{font-size:22px}
-.pr-off{position:relative;background:var(--red);color:#fff;font-size:15px;font-weight:700;padding:5px 14px 5px 22px;line-height:1.1;clip-path:polygon(0 0,88% 0,100% 50%,88% 100%,0 100%,10% 50%)}
-.pr-off small{display:block;font-size:10.5px;font-weight:400}
+.pr-off{display:inline-block;margin-top:8px;background:var(--red);color:#fff;font-size:16px;font-weight:700;line-height:1;padding:7px 18px 20px;clip-path:polygon(0 0,100% 0,100% 62%,50% 100%,0 62%)}
 .pr-off .num{font-size:28px}
-.pr-now{margin-top:6px;color:var(--red);line-height:1;display:flex;align-items:flex-end;justify-content:center;gap:4px}
-.pr-now em{font-style:normal;font-size:16px;font-weight:700;color:var(--red);margin-right:6px;padding-bottom:6px}
-.pr-now .num{font-size:50px;letter-spacing:-.02em}
-.pr-now small{font-size:22px;font-weight:700;padding-bottom:4px}
-.pr-now sup{font-size:11px;color:var(--ink);align-self:flex-start}
+.pr-now{margin-top:8px;color:var(--red);line-height:1;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;column-gap:4px}
+.pr-now em{flex:0 0 100%;display:flex;justify-content:center;font-style:normal;margin-bottom:6px}
+.pr-now em{font-size:19px;font-weight:900;color:#fff}
+.pr-now em span{display:inline-block;background:linear-gradient(180deg,#e0b860,#b8893a);color:#fff;padding:5px 18px;border-radius:30px;letter-spacing:.06em;text-shadow:0 1px 2px rgba(90,50,0,.35)}
+.pr-now .num{font-size:62px;letter-spacing:-.02em;background:linear-gradient(transparent 68%,#ffe36b 68%,#ffe36b 92%,transparent 92%);padding:0 4px}
+.pr-now small{font-size:26px;font-weight:900;padding-bottom:6px}
+.pr-now sup{font-size:12px;color:var(--ink);align-self:flex-end;padding-bottom:8px}
 .cta{display:flex;align-items:center;justify-content:center;gap:12px;margin:18px auto 0;max-width:380px;background:var(--red);color:#fff;font-weight:700;font-size:16px;letter-spacing:.06em;border-radius:40px;padding:14px 12px;box-shadow:0 4px 0 var(--red-d)}
 .cta::after{content:"";width:8px;height:8px;border-top:2px solid #fff;border-right:2px solid #fff;transform:rotate(45deg)}
 .cta2{background:var(--brown);box-shadow:0 4px 0 #3a1e12}
@@ -251,11 +252,9 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
     <div class="bag-photo"><img src="img/thumb_gold.jpg" alt="福袋ゴールドのセット内容"></div>
   </div>
   <div class="pr">
-    <div class="pr-row">
-      <p class="pr-was"><small>通常価格</small><span class="num">55,000</span>円以上分</p>
-      <p class="pr-off"><small>福袋ゴールド</small><span class="num">40</span>%OFF</p>
-    </div>
-    <p class="pr-now"><em>豪華17点セット</em><span class="num">33,000</span><small>円</small><sup>(税込)</sup></p>
+    <p class="pr-was">通常価格<s><span class="num">55,000</span>円以上分</s></p>
+    <p class="pr-off"><span class="num">40</span>%OFF</p>
+    <p class="pr-now"><em><span>豪華17点セット</span></em><span class="num">33,000</span><small>円</small><sup>(税込)</sup></p>
   </div>
   <a class="cta" href="https://item.rakuten.co.jp/danjiki-dojo/2021f_3/">福袋ゴールドを購入する</a>
   <div class="contents">
@@ -313,11 +312,9 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
     <div class="bag-photo"><img src="img/thumb_silver.jpg" alt="福袋シルバーのセット内容"></div>
   </div>
   <div class="pr">
-    <div class="pr-row">
-      <p class="pr-was"><small>通常価格</small><span class="num">35,000</span>円以上分</p>
-      <p class="pr-off"><small>福袋シルバー</small><span class="num">31</span>%OFF</p>
-    </div>
-    <p class="pr-now"><em>豪華11点セット</em><span class="num">25,000</span><small>円</small><sup>(税込)</sup></p>
+    <p class="pr-was">通常価格<s><span class="num">35,000</span>円以上分</s></p>
+    <p class="pr-off"><span class="num">31</span>%OFF</p>
+    <p class="pr-now"><em><span>豪華11点セット</span></em><span class="num">25,000</span><small>円</small><sup>(税込)</sup></p>
   </div>
   <a class="cta" href="https://item.rakuten.co.jp/danjiki-dojo/2021f_2/">福袋シルバーを購入する</a>
   <div class="contents">
@@ -365,11 +362,9 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
     <div class="bag-photo"><img src="img/thumb_bronze.jpg" alt="福袋ブロンズのセット内容"></div>
   </div>
   <div class="pr">
-    <div class="pr-row">
-      <p class="pr-was"><small>通常価格</small><span class="num">21,000</span>円以上分</p>
-      <p class="pr-off"><small>福袋ブロンズ</small><span class="num">22</span>%OFF</p>
-    </div>
-    <p class="pr-now"><em>豪華7点セット</em><span class="num">17,000</span><small>円</small><sup>(税込)</sup></p>
+    <p class="pr-was">通常価格<s><span class="num">21,000</span>円以上分</s></p>
+    <p class="pr-off"><span class="num">22</span>%OFF</p>
+    <p class="pr-now"><em><span>豪華7点セット</span></em><span class="num">17,000</span><small>円</small><sup>(税込)</sup></p>
   </div>
   <a class="cta" href="https://item.rakuten.co.jp/danjiki-dojo/2021f_1/">福袋ブロンズを購入する</a>
   <div class="contents">
