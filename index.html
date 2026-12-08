@@ -213,7 +213,7 @@ span.cm{display:inline!important;font-size:.72em!important;margin:0 .02em!import
   .wrap{zoom:1.12}
   .hb,.spmenu{display:none!important}
   .fv-term .cd{display:none}
-  .side{display:block;position:fixed;top:50%;transform:translateY(-50%);width:236px;z-index:40;left:calc((100vw - 538px)/4 - 118px)}
+  .side{display:block;position:fixed;top:50%;transform:translateY(-50%) scale(var(--iz,1));width:236px;z-index:40;left:calc((100vw - 538px)/4 - 118px)}
   .sdk{position:absolute;height:auto;pointer-events:none;z-index:2}
   .side-r{left:auto;right:calc((100vw - 538px)/4 - 118px)}
   .side-box{background:#fff;border-radius:12px;padding:18px 16px;box-shadow:0 0 0 3px #d9b268,0 8px 24px rgba(60,10,5,.35);text-align:center}
@@ -308,7 +308,7 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
     <p class="side-date num">2027年1月15日<small>(金)</small><br>23:59<small>まで</small></p>
     <div class="cd" data-end="2027-01-15T23:59:59+09:00"><p class="cd-lb">販売終了まで あと</p><p class="cd-t"><span><b class="num cd-d">00</b>日</span><span><b class="num cd-h">00</b>時間</span><span><b class="num cd-m">00</b>分</span><span><b class="num cd-s">00</b>秒</span></p></div>
   </div>
-  <img class="sdk" src="img/deco/dj_06.png" alt="" aria-hidden="true" style="left:-58px;top:-156px;width:296px"><img class="sdk" src="img/deco/dj_04.png" alt="" aria-hidden="true" style="left:-54px;top:calc(100% - 30px);width:90px"><img class="sdk" src="img/deco/dj_03.png" alt="" aria-hidden="true" style="left:72px;top:calc(100% + 24px);width:172px">
+  <img class="sdk" src="img/deco/dj_06.png" alt="" aria-hidden="true" style="left:-58px;top:-156px;width:296px"><img class="sdk" src="img/deco/dj_04.png" alt="" aria-hidden="true" style="left:-54px;top:calc(100% - 30px);width:90px"><img class="sdk" src="img/deco/dj_03.png" alt="" aria-hidden="true" style="left:80px;top:calc(100% + 26px);width:150px">
 </aside>
 <aside class="side side-r" aria-label="メニュー">
   <div class="side-box">
@@ -571,6 +571,14 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
 <p class="foot">© 優光泉</p>
 </div>
 
+<script>
+/* ブラウザの拡大縮小でサイドのパネル・イラストの見た目サイズが変わらないよう打ち消す */
+(function(){
+  var base=window.devicePixelRatio||1,root=document.documentElement;
+  function upd(){root.style.setProperty('--iz',(base/(window.devicePixelRatio||1)).toFixed(4))}
+  upd();addEventListener('resize',upd);
+})();
+</script>
 <script>
 (function(){
   var cds=document.querySelectorAll('.cd');
