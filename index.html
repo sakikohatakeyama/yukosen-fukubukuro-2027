@@ -15,12 +15,12 @@
   --cream:#fbf6ec; --paper:#f4ecdc; --brown:#5a3220; --ink:#3a2a20; --line:#e3d6bd;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:12px}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
 body{--pc:#d42a1d;--wbg:#fbf6ec;background-color:var(--pc);transition:background-color .6s;color:var(--ink);font-family:"BIZ UDPGothic","Noto Sans JP",sans-serif;line-height:1.7;-webkit-text-size-adjust:100%;padding-bottom:56px}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
 .sp{display:inline}
-.wrap{max-width:480px;margin:0 auto;background:var(--wbg);transition:background-color .6s;overflow:hidden}
+.wrap{max-width:480px;margin:0 auto;background:var(--wbg);transition:background-color .6s;overflow:hidden;overflow:clip}
 .num{font-family:"Helvetica Neue",Helvetica,Arial,"Noto Sans JP",sans-serif;font-weight:700;letter-spacing:-.01em}
 
 /* ---------- FV ---------- */
@@ -179,6 +179,47 @@ a{color:inherit;text-decoration:none}
   body.t-bronze{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='20' viewBox='0 0 40 20'%3E%3Ccircle cx='20' cy='-10' r='18.9' fill='%23a5603a' stroke='%23b26e47' stroke-width='1'/%3E%3Ccircle cx='20' cy='-10' r='14.8' fill='none' stroke='%23b26e47' stroke-width='1'/%3E%3Ccircle cx='20' cy='-10' r='10.0' fill='none' stroke='%23b26e47' stroke-width='1'/%3E%3Ccircle cx='20' cy='-10' r='5.2' fill='none' stroke='%23b26e47' stroke-width='1'/%3E%3Ccircle cx='0' cy='0' r='18.9' fill='%23a5603a' stroke='%23b26e47' stroke-width='1'/%3E%3Ccircle cx='0' cy='0' r='14.8' fill='none' stroke='%23b26e47' stroke-width='1'/%3E%3Ccircle cx='0' cy='0' r='10.0' fill='none' stroke='%23b26e47' stroke-width='1'/%3E%3Ccircle cx='0' cy='0' r='5.2' fill='none' stroke='%23b26e47' stroke-width='1'/%3E%3Ccircle cx='40' cy='0' r='18.9' fill='%23a5603a' stroke='%23b26e47' stroke-width='1'/%3E%3Ccircle cx='40' cy='0' r='14.8' fill='none' stroke='%23b26e47' stroke-width='1'/%3E%3Ccircle cx='40' cy='0' r='10.0' fill='none' stroke='%23b26e47' stroke-width='1'/%3E%3Ccircle cx='40' cy='0' r='5.2' fill='none' stroke='%23b26e47' stroke-width='1'/%3E%3Ccircle cx='20' cy='10' r='18.9' fill='%23a5603a' stroke='%23b26e47' stroke-width='1'/%3E%3Ccircle cx='20' cy='10' r='14.8' fill='none' stroke='%23b26e47' stroke-width='1'/%3E%3Ccircle cx='20' cy='10' r='10.0' fill='none' stroke='%23b26e47' stroke-width='1'/%3E%3Ccircle cx='20' cy='10' r='5.2' fill='none' stroke='%23b26e47' stroke-width='1'/%3E%3Ccircle cx='0' cy='20' r='18.9' fill='%23a5603a' stroke='%23b26e47' stroke-width='1'/%3E%3Ccircle cx='0' cy='20' r='14.8' fill='none' stroke='%23b26e47' stroke-width='1'/%3E%3Ccircle cx='0' cy='20' r='10.0' fill='none' stroke='%23b26e47' stroke-width='1'/%3E%3Ccircle cx='0' cy='20' r='5.2' fill='none' stroke='%23b26e47' stroke-width='1'/%3E%3Ccircle cx='40' cy='20' r='18.9' fill='%23a5603a' stroke='%23b26e47' stroke-width='1'/%3E%3Ccircle cx='40' cy='20' r='14.8' fill='none' stroke='%23b26e47' stroke-width='1'/%3E%3Ccircle cx='40' cy='20' r='10.0' fill='none' stroke='%23b26e47' stroke-width='1'/%3E%3Ccircle cx='40' cy='20' r='5.2' fill='none' stroke='%23b26e47' stroke-width='1'/%3E%3Ccircle cx='20' cy='30' r='18.9' fill='%23a5603a' stroke='%23b26e47' stroke-width='1'/%3E%3Ccircle cx='20' cy='30' r='14.8' fill='none' stroke='%23b26e47' stroke-width='1'/%3E%3Ccircle cx='20' cy='30' r='10.0' fill='none' stroke='%23b26e47' stroke-width='1'/%3E%3Ccircle cx='20' cy='30' r='5.2' fill='none' stroke='%23b26e47' stroke-width='1'/%3E%3C/svg%3E")}
   .wrap{box-shadow:0 0 0 4px #d9b268,0 0 40px rgba(60,10,5,.45)}
 }
+
+/* ---------- header / menu ---------- */
+.hd{position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;background:#fff;padding:8px 10px 8px 12px;border-bottom:2px solid var(--red);height:52px}
+.hd-logo img{height:34px;width:auto}
+.hb{width:40px;height:40px;border:0;background:var(--red);border-radius:6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;cursor:pointer}
+.hb span{display:block;width:20px;height:2px;background:#fff;border-radius:2px;transition:transform .25s,opacity .25s}
+.hb[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hb[aria-expanded="true"] span:nth-child(2){opacity:0}
+.hb[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.spmenu{position:fixed;top:52px;left:0;right:0;max-width:480px;margin:0 auto;z-index:59;background:#fff;box-shadow:0 10px 24px rgba(60,10,5,.3);padding:6px 16px 18px;display:none;max-height:calc(100vh - 52px);overflow:auto}
+.spmenu.open{display:block}
+.spmenu-ttl{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:700;letter-spacing:.3em;color:var(--gold);font-size:13px;text-align:center;padding:6px 0}
+.spmenu li,.side-menu li{list-style:none;border-bottom:1px solid var(--line)}
+.spmenu li a,.side-menu li a{display:flex;align-items:center;justify-content:space-between;padding:12px 4px;font-weight:700;color:var(--brown);font-size:15px}
+.spmenu li a::after,.side-menu li a::after{content:"";width:7px;height:7px;border-top:2px solid var(--red);border-right:2px solid var(--red);transform:rotate(45deg);flex:none}
+.menu-top{display:block;margin-top:14px;background:var(--brown);color:#fff;text-align:center;font-weight:700;border-radius:30px;padding:11px;font-size:14px}
+/* countdown */
+.cd{margin-top:8px}
+.cd-lb{font-size:13px;font-weight:700;letter-spacing:.08em}
+.cd-t{display:flex;justify-content:center;align-items:flex-end;gap:6px;margin-top:4px;font-weight:700;font-size:12px;line-height:1}
+.cd-t span{display:flex;align-items:flex-end;gap:2px}
+.cd-t b{display:inline-block;min-width:1.5em;background:#fff;color:var(--red);border-radius:5px;font-size:24px;padding:5px 4px;text-align:center}
+.cd.end .cd-t{display:none}
+/* PC side panels */
+.side{display:none}
+@media (min-width:1000px){
+  .hb,.spmenu{display:none!important}
+  .fv-term .cd{display:none}
+  .side{display:block;position:fixed;top:50%;transform:translateY(-50%);width:236px;z-index:40;left:calc((100vw - 480px)/4 - 118px)}
+  .side-r{left:auto;right:calc((100vw - 480px)/4 - 118px)}
+  .side-box{background:#fff;border-radius:12px;padding:18px 16px;box-shadow:0 0 0 3px #d9b268,0 8px 24px rgba(60,10,5,.35);text-align:center}
+  .side-ttl{font-weight:900;color:var(--red);font-size:18px;letter-spacing:.06em;font-family:"Noto Sans JP",sans-serif}
+  .side-r .side-ttl{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:700;letter-spacing:.3em;color:var(--gold);font-size:15px}
+  .side-date{font-size:19px;color:var(--brown);line-height:1.35;margin-top:4px}
+  .side-date small{font-size:12px}
+  .side .cd{margin-top:12px;background:var(--red);color:#fff;border-radius:8px;padding:10px 4px 12px}
+  .side .cd-t{gap:2px;font-size:11px}
+  .side .cd-t b{font-size:21px;padding:5px 2px}
+  .side-menu{text-align:left;margin-top:4px}
+  .side-menu li a{font-size:14px;padding:10px 2px}
+}
 /* ---------- 福袋ごとの背景色 ---------- */
 body.t-gold{--pc:#c4973a;--wbg:#fbf3df}
 body.t-silver{--pc:#8f99a4;--wbg:#f1f3f6}
@@ -191,7 +232,31 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
 </style>
 </head>
 <body>
+<!-- PC side panels -->
+<aside class="side side-l" aria-label="カウントダウン">
+  <div class="side-box">
+    <p class="side-ttl">期間限定販売！</p>
+    <p class="side-date num">2027年1月15日<small>(金)</small><br>23:59<small>まで</small></p>
+    <div class="cd" data-end="2027-01-15T23:59:59+09:00"><p class="cd-lb">販売終了まで あと</p><p class="cd-t"><span><b class="num cd-d">00</b>日</span><span><b class="num cd-h">00</b>時間</span><span><b class="num cd-m">00</b>分</span><span><b class="num cd-s">00</b>秒</span></p></div>
+  </div>
+</aside>
+<aside class="side side-r" aria-label="メニュー">
+  <div class="side-box">
+    <p class="side-ttl">MENU</p>
+    <ul class="side-menu"><li><a href="#lineup">福袋ラインナップ</a></li><li><a href="#cmp">3つの福袋 中身くらべ</a></li><li><a href="#gold">福袋ゴールド</a></li><li><a href="#silver">福袋シルバー</a></li><li><a href="#bronze">福袋ブロンズ</a></li><li><a href="#voice">お客様の声</a></li><li><a href="#notice">ご購入前にご確認ください</a></li></ul>
+    <a class="menu-top" href="https://www.rakuten.co.jp/danjiki-dojo/" target="_top">断食道場ショップ トップへ</a>
+  </div>
+</aside>
 <div class="wrap">
+<div class="hd">
+  <a class="hd-logo" href="https://www.rakuten.co.jp/danjiki-dojo/" target="_top"><img src="img/logo.jpg" alt="断食道場ショップ トップページへ" width="600" height="98"></a>
+  <button class="hb" id="hb" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="spmenu"><span></span><span></span><span></span></button>
+</div>
+<nav class="spmenu" id="spmenu" aria-label="ページ内メニュー">
+  <p class="spmenu-ttl">MENU</p>
+  <ul><li><a href="#lineup">福袋ラインナップ</a></li><li><a href="#cmp">3つの福袋 中身くらべ</a></li><li><a href="#gold">福袋ゴールド</a></li><li><a href="#silver">福袋シルバー</a></li><li><a href="#bronze">福袋ブロンズ</a></li><li><a href="#voice">お客様の声</a></li><li><a href="#notice">ご購入前にご確認ください</a></li></ul>
+  <a class="menu-top" href="https://www.rakuten.co.jp/danjiki-dojo/" target="_top">断食道場ショップ トップへ</a>
+</nav>
 
 <!-- FV -->
 <header class="fv">
@@ -211,6 +276,7 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
     <div class="fv-term-box">
       <p class="t1">期間限定販売！</p>
       <p class="t2 num">2027年1月15日<small>(金)</small>23:59<small>まで</small></p>
+      <div class="cd" data-end="2027-01-15T23:59:59+09:00"><p class="cd-lb">販売終了まで あと</p><p class="cd-t"><span><b class="num cd-d">00</b>日</span><span><b class="num cd-h">00</b>時間</span><span><b class="num cd-m">00</b>分</span><span><b class="num cd-s">00</b>秒</span></p></div>
     </div>
   </div>
 </header>
@@ -228,7 +294,7 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
     <a class="ltile" href="#bronze"><div class="ph"><img src="img/thumb_bronze.jpg" alt=""></div><p class="lt-nm">福袋ブロンズ</p><p class="lt-pr"><span class="num">17,000</span>円<small>(税込)</small></p><p class="lt-n">7点入り</p></a>
   </div>
 
-  <div class="cmp">
+  <div class="cmp" id="cmp">
     <p class="cmp-ttl">3つの福袋 中身くらべ</p>
     <table>
       <thead><tr><th></th><th class="h-g">ゴールド</th><th class="h-s">シルバー</th><th class="h-b">ブロンズ</th></tr></thead>
@@ -471,6 +537,28 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
     ids.forEach(function(id){b.classList.toggle('t-'+id,id===cur);});
   }
   addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f();
+})();
+</script>
+<script>
+(function(){
+  var cds=document.querySelectorAll('.cd');
+  function pad(n){return (n<10?'0':'')+n}
+  function tick(){
+    cds.forEach(function(c){
+      var r=Date.parse(c.dataset.end)-Date.now();
+      if(r<=0){c.classList.add('end');c.querySelector('.cd-lb').textContent='販売は終了しました';return}
+      var t=Math.floor(r/1000);
+      c.querySelector('.cd-d').textContent=pad(Math.floor(t/86400));
+      c.querySelector('.cd-h').textContent=pad(Math.floor(t%86400/3600));
+      c.querySelector('.cd-m').textContent=pad(Math.floor(t%3600/60));
+      c.querySelector('.cd-s').textContent=pad(t%60);
+    });
+  }
+  tick();setInterval(tick,1000);
+  var hb=document.getElementById('hb'),m=document.getElementById('spmenu');
+  function set(o){hb.setAttribute('aria-expanded',o);hb.setAttribute('aria-label',o?'メニューを閉じる':'メニューを開く');m.classList.toggle('open',o)}
+  hb.addEventListener('click',function(){set(hb.getAttribute('aria-expanded')!=='true')});
+  m.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
 })();
 </script>
 </body>
