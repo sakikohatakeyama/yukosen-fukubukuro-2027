@@ -210,12 +210,12 @@ span.cm{display:inline!important;font-size:.72em!important;margin:0 .02em!import
 /* PC side panels */
 .side{display:none}
 @media (min-width:1000px){
-  .wrap{zoom:1.12}
+  .wrap{zoom:1.2}
   .hb,.spmenu{display:none!important}
   .fv-term .cd{display:none}
-  .side{display:block;position:fixed;top:50%;transform:translateY(-50%) scale(var(--iz,1));width:236px;z-index:40;left:calc((100vw - 538px)/4 - 118px)}
+  .side{display:block;position:fixed;top:50%;transform:translateY(-50%) scale(calc(var(--iz,1) * 1.1));width:236px;z-index:40;left:calc((100vw - 576px)/4 - 118px)}
   .sdk{position:absolute;height:auto;pointer-events:none;z-index:2}
-  .side-r{left:auto;right:calc((100vw - 538px)/4 - 118px)}
+  .side-r{left:auto;right:calc((100vw - 576px)/4 - 118px)}
   .side-box{background:#fff;border-radius:12px;padding:18px 16px;box-shadow:0 0 0 3px #d9b268,0 8px 24px rgba(60,10,5,.35);text-align:center}
   .side-ttl{color:var(--red);font-size:18px}
   .side-r .side-ttl{font-family:"Jost",sans-serif;font-weight:700;letter-spacing:.3em;color:var(--gold);font-size:15px}
