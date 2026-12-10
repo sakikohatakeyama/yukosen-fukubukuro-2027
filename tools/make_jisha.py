@@ -47,7 +47,7 @@ SP = {'優光泉 600ml<small>ボトル</small>': '<td class="o"><b class="num">1
 def addcol(m):
     row = m.group(0)
     if 'class="sum"' in row:
-        return row.replace('</tr>', '<td><b class="num">5<span class="cm">,</span>000</b>円</td></tr>')
+        return row.replace('</tr>', '<td><span class="was">9,696円</span><b class="num">5<span class="cm">,</span>000</b>円</td></tr>')
     if '>おトク<' in row:
         return row.replace('</tr>', '<td><b class="num">48</b>%<small>OFF</small></td></tr>')
     if '>総商品数<' in row:
