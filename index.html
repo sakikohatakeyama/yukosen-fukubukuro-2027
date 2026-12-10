@@ -57,6 +57,19 @@ span.cm{display:inline!important;font-size:.72em!important;margin:0 .02em!import
 .head p{font-size:14px;margin-top:10px}
 
 
+/* ---------- story ---------- */
+.story{padding:40px 16px 8px}
+.story-in{position:relative;background:#fff;border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:-6px;padding:34px 18px 32px;text-align:center}
+.story-in::before,.story-in::after{content:"";position:absolute;width:18px;height:18px;border:2px solid var(--red);transform:rotate(45deg);background:var(--cream)}
+.story-in::before{top:-10px;left:calc(50% - 9px)}
+.story-in::after{bottom:-10px;left:calc(50% - 9px)}
+.story .en{font-size:13px;letter-spacing:.3em;color:var(--gold);font-weight:500}
+.story h2{font-size:23px;font-weight:900;color:var(--brown);letter-spacing:.06em;line-height:1.5;margin-top:6px}
+.story h2 em{font-style:normal;color:var(--red)}
+.story h2::after{content:"";display:block;width:40px;height:2px;background:var(--red);margin:14px auto 0}
+.story p.tx{font-size:15px;line-height:2;color:var(--ink);margin-top:18px;letter-spacing:.02em}
+.story p.tx strong{color:var(--red);font-weight:700}
+
 /* ---------- compare table ---------- */
 .cmp{margin:28px -6px 0;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .cmp-ttl{background:var(--brown);color:#fff;text-align:center;font-weight:700;font-size:19px;padding:8px;letter-spacing:.06em}
@@ -351,6 +364,17 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
     </div>
   </div>
 </header>
+
+<!-- STORY -->
+<section class="story" id="story">
+  <div class="story-in">
+    <p class="en">STORY</p>
+    <h2>一年のはじまりに、<br><em>健康という福</em>を。</h2>
+    <p class="tx">新しい一年を、笑顔で、元気に<br>過ごしていただきたい。<br>そんな想いを込めて、私たちは毎年、<br>福袋をお届けしています。</p>
+    <p class="tx">年末年始は、ごちそうを食べる機会が<br>増えたり、生活リズムが乱れたりする<br>季節でもあります。<br>だからこそ、一年のはじまりに、<br>ご自身の身体をいたわり、<br>健康を意識するきっかけを<br>つくっていただきたい。</p>
+    <p class="tx">今年も皆様の健やかな毎日を願い、<br>優光泉の人気商品を詰め込んだ<br>特別な福袋をご用意しました。<br><strong>皆様にとって、健康と笑顔に<br>あふれる一年になりますように。</strong></p>
+  </div>
+</section>
 
 <!-- LINEUP -->
 <section class="sec" id="lineup">
