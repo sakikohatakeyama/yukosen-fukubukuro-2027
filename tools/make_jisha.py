@@ -119,7 +119,7 @@ CSS = '''
 .cmp .cnm{font-size:12px;white-space:normal}
 .cmp .cimg{flex-basis:24px}.cmp .cimg img{max-width:24px;max-height:32px}
 .cmp td.o{font-size:11px}.cmp td.o b{font-size:17px}
-.cmp tr.sum td{font-size:10px}.cmp tr.sum td b{font-size:13px}
+.cmp tr.sum td{font-size:10px}.cmp tr.sum td b{display:block;font-size:13px}
 .fv-prices{grid-template-columns:repeat(4,1fr);gap:1.2cqw}
 .fv-prices b{font-size:5cqw}
 .fv-prices span{font-size:2.7cqw}
