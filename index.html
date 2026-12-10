@@ -163,8 +163,25 @@ span.cm{display:inline!important;font-size:.72em!important;margin:0 .02em!import
 .it p{font-size:12px;line-height:1.6;margin-top:3px;color:#5a4a3c}
 .it p.it-note{font-size:11px;line-height:1.5;color:#b0281e;margin-top:4px}
 .it-em{color:#b0281e;font-weight:700}
-.cmp-note{margin:0;padding:10px 12px 14px;font-size:10px;line-height:1.6;color:#5a4a3c}
-.cmp-note p+p{margin-top:4px}
+.cmp-note{margin:0;padding:12px 12px 16px;text-align:center}
+.aji-btn{display:inline-flex;align-items:center;gap:6px;padding:9px 12px 9px 10px;border:2px solid var(--red);border-radius:30px;background:#fff;color:var(--red);font:inherit;font-size:12.5px;font-weight:700;line-height:1.3;cursor:pointer;box-shadow:0 3px 0 #b30f0a33;animation:ajiPulse 2.2s ease-in-out infinite}
+.aji-btn:active{transform:translateY(2px);box-shadow:none}
+.aji-btn-ic{flex:0 0 20px;height:20px;border-radius:50%;background:var(--red);color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center}
+.aji-btn-tap{margin-left:2px;padding:2px 7px;border-radius:10px;background:var(--red);color:#fff;font-size:10px}
+.aji-btn-tap::after{content:"";display:inline-block;margin-left:3px;border-left:5px solid #fff;border-top:4px solid transparent;border-bottom:4px solid transparent;vertical-align:0}
+@keyframes ajiPulse{0%,100%{box-shadow:0 3px 0 #b30f0a33,0 0 0 0 rgba(204,0,0,.35)}50%{box-shadow:0 3px 0 #b30f0a33,0 0 0 6px rgba(204,0,0,0)}}
+.aji-modal{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:16px}
+.aji-modal[hidden]{display:none}
+.aji-modal-bg{position:absolute;inset:0;background:rgba(30,10,5,.6)}
+.aji-modal-box{position:relative;width:100%;max-width:420px;max-height:86vh;overflow:auto;background:#fff;border-radius:14px;border:3px solid #d8b25a;padding:22px 18px 18px;color:#3a2a1e;font-size:13px;line-height:1.7}
+.aji-close{position:absolute;top:6px;right:8px;width:34px;height:34px;border:0;background:none;font-size:26px;line-height:1;color:#8a7d70;cursor:pointer}
+.aji-ttl{text-align:center;font-size:17px;font-weight:900;color:var(--red);margin-bottom:12px}
+.aji-sec{background:#fff8ee;border-radius:10px;padding:12px;text-align:center}
+.aji-sec+.aji-sec{margin-top:12px}
+.aji-sec img{display:block;height:92px;width:auto;margin:6px auto 8px}
+.aji-h{display:inline-block;padding:2px 12px;border-radius:14px;background:var(--red);color:#fff;font-weight:700;font-size:12.5px}
+.aji-h.g{background:#b8892a}
+.aji-sm{font-size:11px;color:#8a7d70;margin-top:2px}
 
 /* lineup tiles */
 .ltiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
@@ -426,8 +443,7 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
       </tbody>
     </table>
     <div class="cmp-note">
-      <p>※優光泉600mlボトル・ポケット優光泉15包は、4種類の味から1つお選びいただけます。（スタンダード・梅・ザクローズ・ミカン）和漢は在庫の関係上お選びいただけません。</p>
-      <p>※ポケット優光泉10包は、5種お試しセットです！スタンダード・梅・濃縮和漢発酵・ザクローズ・ミカンが2包ずつ。お味を試しやすいセットです。</p>
+      <button type="button" class="aji-btn" data-open="ajiModal"><span class="aji-btn-ic">？</span>選べる味・5種お試しセットについて<span class="aji-btn-tap">タップ</span></button>
     </div>
   </div>
 </section>
@@ -689,6 +705,32 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
   }
   draw();
 })();
+</script>
+<div class="aji-modal" id="ajiModal" role="dialog" aria-modal="true" aria-labelledby="ajiTtl" hidden>
+  <div class="aji-modal-bg" data-close></div>
+  <div class="aji-modal-box">
+    <button type="button" class="aji-close" data-close aria-label="閉じる">×</button>
+    <p class="aji-ttl" id="ajiTtl">選べる味・5種お試しセット</p>
+    <div class="aji-sec">
+      <p class="aji-h">4種類の味から選べる</p>
+      <img src="img/cut/pocket15s.png" alt="スタンダード・梅・ザクローズ・ミカン" loading="lazy">
+      <p>優光泉600mlボトル・ポケット優光泉15包は、4種類の味から1つお選びいただけます。<br>（スタンダード・梅・ザクローズ・ミカン）</p>
+      <p class="aji-sm">※和漢は在庫の関係上お選びいただけません。</p>
+    </div>
+    <div class="aji-sec">
+      <p class="aji-h g">ポケット優光泉10包は5種お試しセット</p>
+      <img src="img/cut/pocket10s.png" alt="スタンダード・梅・濃縮和漢発酵・ザクローズ・ミカン" loading="lazy">
+      <p>スタンダード・梅・濃縮和漢発酵・ザクローズ・ミカンが2包ずつ。お味を試しやすいセットです。</p>
+    </div>
+  </div>
+</div>
+<script>
+(function(){var m=document.getElementById('ajiModal');if(!m)return;
+function op(){m.hidden=false;document.body.style.overflow='hidden';}
+function cl(){m.hidden=true;document.body.style.overflow='';}
+document.querySelectorAll('[data-open="ajiModal"]').forEach(function(b){b.addEventListener('click',op);});
+m.querySelectorAll('[data-close]').forEach(function(b){b.addEventListener('click',cl);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)cl();});})();
 </script>
 </body>
 </html>
