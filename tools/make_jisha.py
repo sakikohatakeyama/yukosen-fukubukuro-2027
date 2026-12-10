@@ -76,12 +76,12 @@ SEC = f'''<!-- SPECIAL -->
     <p class="contents-hd">気になるセットの内容は？<span>全<b class="num">5</b>点</span></p>
     <ul class="items">
       <li class="it tall">
-        <div class="it-ph"><img src="img/item/bottle_1.jpg" alt="優光泉 600mlボトル" loading="lazy"><span class="it-q">×<b class="num">1</b>本</span></div>
+        <div class="it-ph"><img src="img/item/bottle_aji.jpg" alt="優光泉 600mlボトル" loading="lazy"><span class="it-aji">味が選べる</span><span class="it-q">×<b class="num">1</b>本</span></div>
         <h4>優光泉 600ml<small>ボトル</small></h4>
         <p>まろやかな甘さが人気。フルーツや野菜本来の甘味を生かした素朴な味のロングセラーです。</p>
       </li>
       <li class="it">
-        <div class="it-ph"><img src="img/item/pocket.jpg" alt="ポケット優光泉15包入り" loading="lazy"><span class="it-q">×<b class="num">1</b>箱</span></div>
+        <div class="it-ph"><img src="img/item/pocket.jpg" alt="ポケット優光泉15包入り" loading="lazy"><span class="it-aji">味が選べる</span><span class="it-q">×<b class="num">1</b>箱</span></div>
         <h4>ポケット優光泉<small>15包入り</small></h4>
         <p>1回に飲む量がわかりやすい個包装タイプ。会社や旅行にも持ち歩きやすい！</p>
       </li>
