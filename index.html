@@ -265,14 +265,12 @@ span.cm{display:inline!important;font-size:.72em!important;margin:0 .02em!import
 .thanks{text-align:center;padding:44px 16px 0}
 .thanks p{font-size:15px;font-weight:700;color:var(--brown);line-height:1.9}
 .thanks p em{font-style:normal;color:var(--red)}
-.about{padding:36px 16px 40px;background:#fff;text-align:center}
-.about-ttl{display:inline-block;font-size:19px;font-weight:900;color:var(--brown);letter-spacing:.08em;padding:0 0 10px;border-bottom:2px solid var(--red)}
-.about-main{display:block;width:100%;margin-top:20px;border-radius:8px}
-.about-sub{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
-.about-sub img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px}
-.about-tx{margin-top:18px;font-size:14px;line-height:1.95;color:var(--ink);text-align:left;word-break:auto-phrase}
+.about-tx{margin:14px 0 0;font-size:14px!important;font-weight:400!important;line-height:1.9!important;color:var(--ink)!important;text-align:left;word-break:auto-phrase}
 .about-tx em{font-style:normal;font-weight:700;color:var(--red)}
-.thanks img{margin:96px -16px 0;width:calc(100% + 32px);max-width:none}
+.about-row{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:24px 0 0}
+.thanks{padding-bottom:40px!important}
+.about-row img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px;margin:0}
+.thanks>img{margin:56px -16px 0;width:calc(100% + 32px);max-width:none}
 
 /* ---------- sticky bottom nav ---------- */
 
@@ -740,19 +738,14 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
 
 <!-- THANKS -->
 <section class="thanks">
-  <i class="dk dk-ume" style="left:40px;top:130px;width:22px"></i><i class="dk dk-hishi" style="left:72px;top:146px;width:30px"></i><i class="dk dk-kira" style="left:96px;top:112px;width:13px"></i><i class="dk dk-matsu" style="right:36px;top:118px;width:68px"></i>
+  <i class="dk dk-ume" style="left:40px;top:280px;width:22px"></i><i class="dk dk-hishi" style="left:72px;top:296px;width:30px"></i><i class="dk dk-kira" style="left:96px;top:262px;width:13px"></i><i class="dk dk-matsu" style="right:36px;top:268px;width:68px"></i>
   <p style="font-size:13px;font-weight:400">＼ ここまで見てくださってありがとうございます！ ／</p>
-  <p style="margin-top:10px">優光泉は、今年も<em>あなた</em>の<br><em>健康</em>と<em>笑顔</em>を応援します！</p>
+  <p class="about-tx">断食道場（ファスティング施設）を運営し<em>35年以上</em>、お客様の笑顔をサポートして参りました。お客様に効果的なファスティングをご体験いただくため、酵素ドリンク<em>『優光泉』</em>を独自に開発しました。</p>
+  <p style="margin-top:18px">優光泉は、今年も<em>あなた</em>の<br><em>健康</em>と<em>笑顔</em>を応援します！</p>
   <p style="margin-top:14px">2027年も、一緒に<br>Happyな一年を過ごしましょう</p>
-  <img src="img/bottles.jpg" alt="優光泉 4種のボトル" loading="lazy">
+  <div class="about-row"><img src="img/about_shop.jpg" alt="優光泉のボトルと店舗" loading="lazy" decoding="async"><img src="img/about_dojo1.jpg" alt="断食道場の酵素風呂" loading="lazy" decoding="async"><img src="img/about_dojo2.jpg" alt="断食道場の酵素風呂" loading="lazy" decoding="async"></div>
 </section>
 
-<section class="about">
-  <p class="about-ttl">優光泉について</p>
-  <img class="about-main" src="img/about_shop.jpg" alt="優光泉のボトルと店舗" loading="lazy" decoding="async">
-  <div class="about-sub"><img src="img/about_dojo1.jpg" alt="断食道場の酵素風呂" loading="lazy" decoding="async"><img src="img/about_dojo2.jpg" alt="断食道場の酵素風呂" loading="lazy" decoding="async"></div>
-  <p class="about-tx">断食道場（ファスティング施設）を運営し<em>35年以上</em>、お客様の笑顔をサポートして参りました。お客様に効果的なファスティングをご体験いただくため、酵素ドリンク<em>『優光泉』</em>を独自に開発しました。</p>
-</section>
 
 <p class="foot">© 優光泉</p>
 </div>
