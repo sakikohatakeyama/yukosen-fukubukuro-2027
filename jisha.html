@@ -161,7 +161,20 @@ span.cm{display:inline!important;font-size:.72em!important;margin:0 .02em!import
 .it h4{font-size:14.5px;color:var(--brown);line-height:1.35;margin-top:7px}
 .it h4 small{display:block;font-size:12px;color:var(--red);font-weight:700}
 .it p{font-size:12px;line-height:1.6;margin-top:3px;color:#5a4a3c}
-.it p.it-note{font-size:11px;line-height:1.5;color:#b0281e;margin-top:4px}
+.aji-box{margin:0 0 16px;padding:16px 12px 14px;background:#fffaf0;border:2px solid #d8b25a;border-radius:12px;text-align:center}
+.aji-box-ttl{display:inline-block;margin:-4px 0 10px;padding:4px 16px;border-radius:20px;background:var(--red);color:#fff;font-size:15px;font-weight:900;letter-spacing:.04em}
+.aji-box-tx{font-size:14px;line-height:1.6;color:#3a2a1e;margin-bottom:10px}
+.aji-box-tx b{color:var(--red)}
+.aji-box-ph{display:flex;gap:6px;align-items:center;justify-content:center}
+.aji-box-ph img{display:block;width:calc(50% - 3px);height:auto}
+.aji-box-ph.one img{width:62%}
+.aji-box-sub{margin:10px 0 6px;font-size:13.5px;font-weight:900;color:#3a2a1e}
+.aji-pills{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;list-style:none;margin:0;padding:0}
+.aji-pills li{padding:5px 0;border-radius:20px;color:#fff;font-size:11px;font-weight:700;letter-spacing:-.02em}
+.aji-pills .p1{background:#8cb43c}.aji-pills .p2{background:#d9545e}.aji-pills .p3{background:#8e1e34}.aji-pills .p4{background:#e9a024}
+.aji-box-warn{margin-top:10px;padding:8px 6px;border-radius:8px;background:#fde8e4;border:1px dashed var(--red);font-size:12px;line-height:1.55;color:#3a2a1e}
+.aji-box-warn b{color:var(--red)}
+.aji-box-sm{margin-top:6px;font-size:10.5px;color:#8a7d70}
 .it-em{color:#b0281e;font-weight:700}
 .cmp-note{margin:0;padding:12px 12px 16px;text-align:center}
 .aji-btn{display:inline-flex;align-items:center;gap:6px;padding:9px 12px 9px 10px;border:2px solid var(--red);border-radius:30px;background:#fff;color:var(--red);font:inherit;font-size:12.5px;font-weight:700;line-height:1.3;cursor:pointer;box-shadow:0 3px 0 #b30f0a33;animation:ajiPulse 2.2s ease-in-out infinite}
@@ -486,18 +499,17 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
   <a class="cta" href="#">福袋ゴールドを購入する</a>
   <div class="contents">
     <p class="contents-hd">気になるセットの内容は？<span>全<b class="num">21</b>点</span></p>
+    <div class="aji-box"><p class="aji-box-ttl">福袋でもお味が選べます！</p><p class="aji-box-tx"><b>600mlボトル</b>と<b>ポケット優光泉15包</b>は<br>お好きな味をお選びいただけます。</p><div class="aji-box-ph"><img src="img/aji_bottles.jpg" alt="優光泉600mlボトル 4種類の味" loading="lazy"><img src="img/aji_boxes.jpg" alt="ポケット優光泉15包 4種類の味" loading="lazy"></div><p class="aji-box-sub">＼ 選べるお味はこの4種類 ／</p><ul class="aji-pills"><li class="p1">スタンダード</li><li class="p2">梅</li><li class="p3">ザクローズ</li><li class="p4">ミカン</li></ul><p class="aji-box-sm">※和漢は在庫の関係上お選びいただけません。</p></div>
     <ul class="items">
       <li class="it tall">
         <div class="it-ph"><img src="img/item/bottle_aji.jpg" alt="優光泉 600mlボトル" loading="lazy"><span class="it-aji">味が選べる</span><span class="it-q">×<b class="num">8</b>本</span></div>
         <h4>優光泉 600ml<small>ボトル</small></h4>
         <p>まろやかな甘さが人気。フルーツや野菜本来の甘味を生かした素朴な味のロングセラーです。</p>
-        <p class="it-note">※4種類の味から1つお選びいただけます（スタンダード・梅・ザクローズ・ミカン）。和漢は在庫の関係上お選びいただけません。</p>
       </li>
       <li class="it">
         <div class="it-ph"><img src="img/item/pocket.jpg" alt="ポケット優光泉15包入り" loading="lazy"><span class="it-aji">味が選べる</span><span class="it-q">×<b class="num">3</b>箱</span></div>
         <h4>ポケット優光泉<small>15包入り</small></h4>
         <p>1回に飲む量がわかりやすい個包装タイプ。会社や旅行にも持ち歩きやすい！</p>
-        <p class="it-note">※4種類の味から1つお選びいただけます（スタンダード・梅・ザクローズ・ミカン）。和漢は在庫の関係上お選びいただけません。</p>
       </li>
       <li class="it">
         <div class="it-ph"><img src="img/item/jelly15.jpg" alt="酵素ゼリー15包入り" loading="lazy"><span class="it-aji ora">置き換えに</span><span class="it-q">×<b class="num">1</b>箱</span></div>
@@ -544,18 +556,17 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
   <a class="cta" href="#">福袋シルバーを購入する</a>
   <div class="contents">
     <p class="contents-hd">気になるセットの内容は？<span>全<b class="num">15</b>点</span></p>
+    <div class="aji-box"><p class="aji-box-ttl">福袋でもお味が選べます！</p><p class="aji-box-tx"><b>600mlボトル</b>と<b>ポケット優光泉15包</b>は<br>お好きな味をお選びいただけます。</p><div class="aji-box-ph"><img src="img/aji_bottles.jpg" alt="優光泉600mlボトル 4種類の味" loading="lazy"><img src="img/aji_boxes.jpg" alt="ポケット優光泉15包 4種類の味" loading="lazy"></div><p class="aji-box-sub">＼ 選べるお味はこの4種類 ／</p><ul class="aji-pills"><li class="p1">スタンダード</li><li class="p2">梅</li><li class="p3">ザクローズ</li><li class="p4">ミカン</li></ul><p class="aji-box-sm">※和漢は在庫の関係上お選びいただけません。</p></div>
     <ul class="items">
       <li class="it tall">
         <div class="it-ph"><img src="img/item/bottle_aji.jpg" alt="優光泉 600mlボトル" loading="lazy"><span class="it-aji">味が選べる</span><span class="it-q">×<b class="num">4</b>本</span></div>
         <h4>優光泉 600ml<small>ボトル</small></h4>
         <p>まろやかな甘さが人気。フルーツや野菜本来の甘味を生かした素朴な味のロングセラーです。</p>
-        <p class="it-note">※4種類の味から1つお選びいただけます（スタンダード・梅・ザクローズ・ミカン）。和漢は在庫の関係上お選びいただけません。</p>
       </li>
       <li class="it">
         <div class="it-ph"><img src="img/item/pocket.jpg" alt="ポケット優光泉15包入り" loading="lazy"><span class="it-aji">味が選べる</span><span class="it-q">×<b class="num">3</b>箱</span></div>
         <h4>ポケット優光泉<small>15包入り</small></h4>
         <p>1回に飲む量がわかりやすい個包装タイプ。会社や旅行にも持ち歩きやすい！</p>
-        <p class="it-note">※4種類の味から1つお選びいただけます（スタンダード・梅・ザクローズ・ミカン）。和漢は在庫の関係上お選びいただけません。</p>
       </li>
       <li class="it">
         <div class="it-ph"><img src="img/item/jelly15.jpg" alt="酵素ゼリー15包入り" loading="lazy"><span class="it-aji ora">置き換えに</span><span class="it-q">×<b class="num">1</b>箱</span></div>
@@ -602,12 +613,12 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
   <a class="cta" href="#">福袋ブロンズを購入する</a>
   <div class="contents">
     <p class="contents-hd">気になるセットの内容は？<span>全<b class="num">5</b>点</span></p>
+    <div class="aji-box"><p class="aji-box-ttl">福袋でもお味が選べます！</p><p class="aji-box-tx"><b>600mlボトル</b>はお好きな味を<br>お選びいただけます。</p><div class="aji-box-ph one"><img src="img/aji_bottles.jpg" alt="優光泉600mlボトル 4種類の味" loading="lazy"></div><p class="aji-box-sub">＼ 選べるお味はこの4種類 ／</p><ul class="aji-pills"><li class="p1">スタンダード</li><li class="p2">梅</li><li class="p3">ザクローズ</li><li class="p4">ミカン</li></ul><p class="aji-box-warn">ブロンズはポケット優光泉15包が入らないため、<br>味をお選びいただけるのは<b>600mlボトルのみ</b>です。</p><p class="aji-box-sm">※和漢は在庫の関係上お選びいただけません。</p></div>
     <ul class="items">
       <li class="it tall">
         <div class="it-ph"><img src="img/item/bottle_aji.jpg" alt="優光泉 600mlボトル" loading="lazy"><span class="it-aji">味が選べる</span><span class="it-q">×<b class="num">2</b>本</span></div>
         <h4>優光泉 600ml<small>ボトル</small></h4>
         <p>まろやかな甘さが人気。フルーツや野菜本来の甘味を生かした素朴な味のロングセラーです。</p>
-        <p class="it-note">※4種類の味から1つお選びいただけます（スタンダード・梅・ザクローズ・ミカン）。和漢は在庫の関係上お選びいただけません。</p>
       </li>
       <li class="it">
         <div class="it-ph"><img src="img/item/kuwa.jpg" alt="くわタブレット" loading="lazy"><span class="it-aji tea">毎日の習慣に</span><span class="it-q">×<b class="num">1</b>袋</span></div>
@@ -638,6 +649,7 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
   <a class="cta" href="#">福袋スペシャルを購入する</a>
   <div class="contents">
     <p class="contents-hd">気になるセットの内容は？<span>全<b class="num">5</b>点</span></p>
+    <div class="aji-box"><p class="aji-box-ttl">福袋でもお味が選べます！</p><p class="aji-box-tx"><b>600mlボトル</b>と<b>ポケット優光泉15包</b>は<br>お好きな味をお選びいただけます。</p><div class="aji-box-ph"><img src="img/aji_bottles.jpg" alt="優光泉600mlボトル 4種類の味" loading="lazy"><img src="img/aji_boxes.jpg" alt="ポケット優光泉15包 4種類の味" loading="lazy"></div><p class="aji-box-sub">＼ 選べるお味はこの4種類 ／</p><ul class="aji-pills"><li class="p1">スタンダード</li><li class="p2">梅</li><li class="p3">ザクローズ</li><li class="p4">ミカン</li></ul><p class="aji-box-sm">※和漢は在庫の関係上お選びいただけません。</p></div>
     <ul class="items">
       <li class="it tall">
         <div class="it-ph"><img src="img/item/bottle_aji.jpg" alt="優光泉 600mlボトル" loading="lazy"><span class="it-aji">味が選べる</span><span class="it-q">×<b class="num">1</b>本</span></div>
