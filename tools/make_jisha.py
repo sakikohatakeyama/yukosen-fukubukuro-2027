@@ -53,7 +53,7 @@ def addcol(m):
     if '>総商品数<' in row:
         return row.replace('</tr>', '<td><b class="num">5</b>点</td></tr>')
     for k, v in SP.items():
-        if '<span class="cnm">' + k + '</span>' in row:
+        if '<span class="cnm">' + k in row:
             return row.replace('</tr>', v + '</tr>')
     return row.replace('</tr>', '<td class="x">—</td></tr>')
 cmp = re.search(r'<div class="cmp" id="cmp">.*?</tbody>', s, flags=re.S)
