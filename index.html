@@ -147,6 +147,7 @@ span.cm{display:inline!important;font-size:.72em!important;margin:0 .02em!import
 .it-ph img{width:100%;height:100%;object-fit:cover}
 .it.tall .it-ph{background:radial-gradient(circle at 50% 60%,#fff,#f6efe0)}
 .it.tall .it-ph img{object-fit:contain;padding:4px 0}
+.it-tbd{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:repeating-linear-gradient(45deg,#faf5ea 0 8px,#f3ead7 8px 16px);color:#b39c78;font-size:12px;font-weight:700;letter-spacing:.1em}
 .it-q{position:absolute;right:0;bottom:0;background:var(--red);color:#fff;font-size:11px;font-weight:700;padding:1px 8px 1px 9px;border-top-left-radius:8px;line-height:1.5}
 .it-q b{font-size:18px;margin:0 1px}
 .it-new{position:absolute;left:6px;top:6px;z-index:1;background:#f08a1c;color:#fff;font-size:11px;font-weight:700;border-radius:3px;padding:0 6px;line-height:1.7}
@@ -346,13 +347,13 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
 <header class="fv">
   <div class="fv-pic">
     <img src="img/fv_tokushu.jpg" alt="新年の福を、ぎゅっと詰めて。優光泉 福袋 2027 HAPPY BAG">
-    <div class="fv-badge"><small>最大</small><b class="num">40<i>%</i></b><span>OFF</span></div>
+    <div class="fv-badge"><small>最大</small><b class="num">39.8<i>%</i></b><span>OFF</span></div>
     <div class="fv-bag">
       <p class="fv-bag-lead">中身が見える3つの福袋</p>
       <div class="fv-prices">
-        <a href="#gold"><span>ゴールド</span><b class="num">33<span class="cm">,</span>000<small>円</small></b></a>
+        <a href="#gold"><span>ゴールド</span><b class="num">34<span class="cm">,</span>000<small>円</small></b></a>
         <a href="#silver"><span>シルバー</span><b class="num">25<span class="cm">,</span>000<small>円</small></b></a>
-        <a href="#bronze"><span>ブロンズ</span><b class="num">17<span class="cm">,</span>000<small>円</small></b></a>
+        <a href="#bronze"><span>ブロンズ</span><b class="num">10<span class="cm">,</span>800<small>円</small></b></a>
       </div>
     </div>
   </div>
@@ -384,9 +385,9 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
     <p>気になる福袋をタップすると<br>詳しい内容へ移動します</p>
   </div>
   <div class="ltiles">
-    <a class="ltile" href="#gold"><div class="ph"><img src="img/thumb_gold.jpg" alt=""></div><p class="lt-nm">福袋ゴールド</p><p class="lt-pr"><span class="num">33<span class="cm">,</span>000</span>円<small>(税込)</small></p><p class="lt-n">17点入り</p></a>
-    <a class="ltile" href="#silver"><div class="ph"><img src="img/thumb_silver.jpg" alt=""></div><p class="lt-nm">福袋シルバー</p><p class="lt-pr"><span class="num">25<span class="cm">,</span>000</span>円<small>(税込)</small></p><p class="lt-n">11点入り</p></a>
-    <a class="ltile" href="#bronze"><div class="ph"><img src="img/thumb_bronze.jpg" alt=""></div><p class="lt-nm">福袋ブロンズ</p><p class="lt-pr"><span class="num">17<span class="cm">,</span>000</span>円<small>(税込)</small></p><p class="lt-n">7点入り</p></a>
+    <a class="ltile" href="#gold"><div class="ph"><img src="img/thumb_gold.jpg" alt=""></div><p class="lt-nm">福袋ゴールド</p><p class="lt-pr"><span class="num">34<span class="cm">,</span>000</span>円<small>(税込)</small></p><p class="lt-n">21点入り</p></a>
+    <a class="ltile" href="#silver"><div class="ph"><img src="img/thumb_silver.jpg" alt=""></div><p class="lt-nm">福袋シルバー</p><p class="lt-pr"><span class="num">25<span class="cm">,</span>000</span>円<small>(税込)</small></p><p class="lt-n">15点入り</p></a>
+    <a class="ltile" href="#bronze"><div class="ph"><img src="img/thumb_bronze.jpg" alt=""></div><p class="lt-nm">福袋ブロンズ</p><p class="lt-pr"><span class="num">10<span class="cm">,</span>800</span>円<small>(税込)</small></p><p class="lt-n">5点入り</p></a>
   </div>
 
   <div class="cmp" id="cmp">
@@ -394,16 +395,19 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
     <table>
       <thead><tr><th></th><th class="h-g">ゴールド</th><th class="h-s">シルバー</th><th class="h-b">ブロンズ</th></tr></thead>
       <tbody>
-        <tr><th><div class="cth"><span class="cimg c-standard"><img src="img/cut/standard.png" alt="" loading="lazy"></span><span class="cnm">優光泉 600ml<small>スタンダード</small></span></div></th><td class="o"><b class="num">8</b>本</td><td class="o"><b class="num">4</b>本</td><td class="o"><b class="num">2</b>本</td></tr>
-        <tr><th><div class="cth"><span class="cimg c-mikan"><img src="img/cut/mikan.png" alt="" loading="lazy"></span><span class="cnm">優光泉 600ml<small>ミカン味</small></span></div></th><td class="o"><b class="num">1</b>本</td><td class="o"><b class="num">1</b>本</td><td class="o"><b class="num">1</b>本</td></tr>
-        <tr><th><div class="cth"><span class="cimg c-pocket"><img src="img/cut/pocket.png" alt="" loading="lazy"></span><span class="cnm">ポケット優光泉<small>15包入り</small></span></div></th><td class="o"><b class="num">2</b>箱</td><td class="o"><b class="num">2</b>箱</td><td class="o"><b class="num">1</b>箱</td></tr>
-        <tr><th><div class="cth"><span class="cimg c-otameshi"><img src="img/cut/otameshi.png" alt="" loading="lazy"></span><span class="cnm">4種お試しセット<small>8包入り</small></span></div></th><td class="o"><b class="num">1</b>箱</td><td class="o"><b class="num">1</b>箱</td><td class="o"><b class="num">1</b>箱</td></tr>
-        <tr><th><div class="cth"><span class="cimg c-kuwa"><img src="img/cut/kuwa.png" alt="" loading="lazy"></span><span class="cnm">くわタブレット</span></div></th><td class="o"><b class="num">2</b>袋</td><td class="o"><b class="num">2</b>袋</td><td class="o"><b class="num">1</b>袋</td></tr>
-        <tr><th><div class="cth"><span class="cimg c-jugo"><img src="img/cut/jugo.png" alt="" loading="lazy"></span><span class="cnm">国産十五穀米</span></div></th><td class="o"><b class="num">1</b>個</td><td class="o"><b class="num">1</b>個</td><td class="o"><b class="num">1</b>個</td></tr>
-        <tr><th><div class="cth"><span class="cimg c-goma"><img src="img/cut/goma.png" alt="" loading="lazy"></span><span class="cnm">有機黒ごま塩</span></div></th><td class="o"><b class="num">1</b>袋</td><td class="x">—</td><td class="x">—</td></tr>
-        <tr><th><div class="cth"><span class="cimg c-miso"><img src="img/cut/miso.png" alt="" loading="lazy"></span><span class="cnm">有機立科みそ汁</span></div></th><td class="o"><b class="num">1</b>袋</td><td class="x">—</td><td class="x">—</td></tr>
-        <tr class="sum"><th><div class="cth"><span class="cnm">価格<small>(税込)</small></span></div></th><td><b class="num">33<span class="cm">,</span>000</b>円</td><td><b class="num">25<span class="cm">,</span>000</b>円</td><td><b class="num">17<span class="cm">,</span>000</b>円</td></tr>
-        <tr class="cnt"><th><div class="cth"><span class="cnm">総商品数</span></div></th><td><b class="num">17</b>点</td><td><b class="num">11</b>点</td><td><b class="num">7</b>点</td></tr>
+        <tr><th><div class="cth"><span class="cimg c-standard"><img src="img/cut/standard.png" alt="" loading="lazy"></span><span class="cnm">優光泉 600ml<small>ボトル</small></span></div></th><td class="o"><b class="num">8</b>本</td><td class="o"><b class="num">4</b>本</td><td class="o"><b class="num">2</b>本</td></tr>
+        <tr><th><div class="cth"><span class="cimg c-pocket"><img src="img/cut/pocket.png" alt="" loading="lazy"></span><span class="cnm">ポケット優光泉<small>15包入り</small></span></div></th><td class="o"><b class="num">3</b>箱</td><td class="o"><b class="num">3</b>箱</td><td class="x">—</td></tr>
+        <tr><th><div class="cth"><span class="cimg c-pocket"><img src="img/cut/pocket.png" alt="" loading="lazy"></span><span class="cnm">ポケット優光泉<small>10包入り</small></span></div></th><td class="o"><b class="num">1</b>箱</td><td class="o"><b class="num">1</b>箱</td><td class="o"><b class="num">1</b>箱</td></tr>
+        <tr><th><div class="cth"><span class="cimg"></span><span class="cnm">酵素ゼリー<small>15包入り</small></span></div></th><td class="o"><b class="num">1</b>箱</td><td class="o"><b class="num">1</b>箱</td><td class="x">—</td></tr>
+        <tr><th><div class="cth"><span class="cimg"></span><span class="cnm">酵素ゼリー<small>6包入り</small></span></div></th><td class="x">—</td><td class="x">—</td><td class="o"><b class="num">1</b>袋</td></tr>
+        <tr><th><div class="cth"><span class="cimg c-kuwa"><img src="img/cut/kuwa.png" alt="" loading="lazy"></span><span class="cnm">くわタブレット</span></div></th><td class="o"><b class="num">2</b>袋</td><td class="o"><b class="num">1</b>袋</td><td class="o"><b class="num">1</b>袋</td></tr>
+        <tr><th><div class="cth"><span class="cimg"></span><span class="cnm">目盛付きコップ</span></div></th><td class="o"><b class="num">1</b>個</td><td class="o"><b class="num">1</b>個</td><td class="x">—</td></tr>
+        <tr><th><div class="cth"><span class="cimg"></span><span class="cnm">充実雑穀</span></div></th><td class="o"><b class="num">1</b>個</td><td class="o"><b class="num">1</b>個</td><td class="x">—</td></tr>
+        <tr><th><div class="cth"><span class="cimg c-miso"><img src="img/cut/miso.png" alt="" loading="lazy"></span><span class="cnm">有機立科みそ汁</span></div></th><td class="o"><b class="num">2</b>個</td><td class="o"><b class="num">2</b>個</td><td class="x">—</td></tr>
+        <tr><th><div class="cth"><span class="cimg"></span><span class="cnm">雑穀入り<br>発芽玄米ごはん</span></div></th><td class="o"><b class="num">2</b>個</td><td class="o"><b class="num">1</b>個</td><td class="x">—</td></tr>
+        <tr class="sum"><th><div class="cth"><span class="cnm">価格<small>(税込)</small></span></div></th><td><b class="num">34<span class="cm">,</span>000</b>円</td><td><b class="num">25<span class="cm">,</span>000</b>円</td><td><b class="num">10<span class="cm">,</span>800</b>円</td></tr>
+        <tr class="cnt"><th><div class="cth"><span class="cnm">割引率</span></div></th><td><b class="num">39.8</b>%</td><td><b class="num">30.1</b>%</td><td><b class="num">24.1</b>%</td></tr>
+        <tr class="cnt"><th><div class="cth"><span class="cnm">総商品数</span></div></th><td><b class="num">21</b>点</td><td><b class="num">15</b>点</td><td><b class="num">5</b>点</td></tr>
       </tbody>
     </table>
   </div>
@@ -420,27 +424,21 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
   </div>
   <a class="cta" href="https://item.rakuten.co.jp/danjiki-dojo/2021f_3/">福袋ゴールドを購入する</a>
   <div class="contents">
-    <p class="contents-hd">気になるセットの内容は？<span>全<b class="num">17</b>点</span></p>
+    <p class="contents-hd">気になるセットの内容は？<span>全<b class="num">21</b>点</span></p>
     <ul class="items">
       <li class="it tall">
-        <div class="it-ph"><img src="img/item/standard.jpg" alt="優光泉 600mlスタンダード" loading="lazy"><span class="it-q">×<b class="num">8</b>本</span></div>
-        <h4>優光泉 600ml<small>スタンダード</small></h4>
+        <div class="it-ph"><img src="img/item/standard.jpg" alt="優光泉 600mlボトル" loading="lazy"><span class="it-q">×<b class="num">8</b>本</span></div>
+        <h4>優光泉 600ml<small>ボトル</small></h4>
         <p>まろやかな甘さが人気。フルーツや野菜本来の甘味を生かした素朴な味のロングセラーです。</p>
       </li>
-      <li class="it tall">
-        <div class="it-ph"><img src="img/item/mikan.jpg" alt="優光泉 600mlミカン味" loading="lazy"><span class="it-q">×<b class="num">1</b>本</span></div>
-        <h4>優光泉 600ml<small>ミカン味</small></h4>
-        <p>ほんのり甘く、酸味は控えめ。毎日続けやすいフルーティーなフレーバーです。</p>
-      </li>
       <li class="it">
-        <div class="it-ph"><img src="img/item/pocket.jpg" alt="ポケット優光泉15包入り" loading="lazy"><span class="it-q">×<b class="num">2</b>箱</span></div>
+        <div class="it-ph"><img src="img/item/pocket.jpg" alt="ポケット優光泉15包入り" loading="lazy"><span class="it-q">×<b class="num">3</b>箱</span></div>
         <h4>ポケット優光泉<small>15包入り</small></h4>
         <p>1回に飲む量がわかりやすい個包装タイプ。会社や旅行にも持ち歩きやすい！</p>
       </li>
       <li class="it">
-        <div class="it-ph"><img src="img/item/otameshi.jpg" alt="4種お試しセット8包入り" loading="lazy"><span class="it-q">×<b class="num">1</b>箱</span></div>
-        <h4>4種お試しセット<small>8包入り</small></h4>
-        <p>スタンダード・梅・濃縮和漢発酵・ザクローズが2包ずつ。お味を試しやすいセットです。</p>
+        <div class="it-ph"><span class="it-tbd">画像準備中</span><span class="it-q">×<b class="num">1</b>箱</span></div>
+        <h4>酵素ゼリー<small>15包入り</small></h4>
       </li>
       <li class="it">
         <div class="it-ph"><img src="img/item/kuwa.jpg" alt="くわタブレット" loading="lazy"><span class="it-q">×<b class="num">2</b>袋</span></div>
@@ -448,19 +446,26 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
         <p>5粒あたり有胞子性乳酸菌を1億個配合したタブレットです。</p>
       </li>
       <li class="it">
-        <div class="it-ph"><img src="img/item/jugo.jpg" alt="国産十五穀米" loading="lazy"><span class="it-q">×<b class="num">1</b>個</span></div>
-        <h4>国産十五穀米</h4>
-        <p>農薬不使用の国産原料100%。15種類の穀物・豆をブレンドしています。</p>
+        <div class="it-ph"><span class="it-tbd">画像準備中</span><span class="it-q">×<b class="num">1</b>個</span></div>
+        <h4>目盛付きコップ</h4>
       </li>
       <li class="it">
-        <div class="it-ph"><img src="img/item/goma.jpg" alt="有機黒ごま塩" loading="lazy"><span class="it-q">×<b class="num">1</b>袋</span></div>
-        <h4>有機黒ごま塩</h4>
-        <p>有機黒ごまと伝統海塩「海の精」を使用。黒すりごまの豊かな風味と程よい塩味。</p>
+        <div class="it-ph"><img src="img/item/pocket.jpg" alt="ポケット優光泉10包入り" loading="lazy"><span class="it-q">×<b class="num">1</b>箱</span></div>
+        <h4>ポケット優光泉<small>10包入り</small></h4>
+        <p>1回に飲む量がわかりやすい個包装タイプ。会社や旅行にも持ち歩きやすい！</p>
       </li>
       <li class="it">
-        <div class="it-ph"><img src="img/item/miso.jpg" alt="有機立科みそ汁" loading="lazy"><span class="it-q">×<b class="num">1</b>袋</span></div>
+        <div class="it-ph"><span class="it-tbd">画像準備中</span><span class="it-q">×<b class="num">1</b>個</span></div>
+        <h4>充実雑穀</h4>
+      </li>
+      <li class="it">
+        <div class="it-ph"><img src="img/item/miso.jpg" alt="有機立科みそ汁" loading="lazy"><span class="it-q">×<b class="num">2</b>個</span></div>
         <h4>有機立科みそ汁</h4>
         <p>お湯を注ぐだけの簡単みそ汁。有機立科米みそを使用しています。</p>
+      </li>
+      <li class="it">
+        <div class="it-ph"><span class="it-tbd">画像準備中</span><span class="it-q">×<b class="num">2</b>個</span></div>
+        <h4>雑穀入り<br>発芽玄米ごはん</h4>
       </li>
     </ul>
   </div>
@@ -475,37 +480,48 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
   </div>
   <a class="cta" href="https://item.rakuten.co.jp/danjiki-dojo/2021f_2/">福袋シルバーを購入する</a>
   <div class="contents">
-    <p class="contents-hd">気になるセットの内容は？<span>全<b class="num">11</b>点</span></p>
+    <p class="contents-hd">気になるセットの内容は？<span>全<b class="num">15</b>点</span></p>
     <ul class="items">
       <li class="it tall">
-        <div class="it-ph"><img src="img/item/standard.jpg" alt="優光泉 600mlスタンダード" loading="lazy"><span class="it-q">×<b class="num">4</b>本</span></div>
-        <h4>優光泉 600ml<small>スタンダード</small></h4>
+        <div class="it-ph"><img src="img/item/standard.jpg" alt="優光泉 600mlボトル" loading="lazy"><span class="it-q">×<b class="num">4</b>本</span></div>
+        <h4>優光泉 600ml<small>ボトル</small></h4>
         <p>まろやかな甘さが人気。フルーツや野菜本来の甘味を生かした素朴な味のロングセラーです。</p>
       </li>
-      <li class="it tall">
-        <div class="it-ph"><img src="img/item/mikan.jpg" alt="優光泉 600mlミカン味" loading="lazy"><span class="it-q">×<b class="num">1</b>本</span></div>
-        <h4>優光泉 600ml<small>ミカン味</small></h4>
-        <p>ほんのり甘く、酸味は控えめ。毎日続けやすいフルーティーなフレーバーです。</p>
-      </li>
       <li class="it">
-        <div class="it-ph"><img src="img/item/pocket.jpg" alt="ポケット優光泉15包入り" loading="lazy"><span class="it-q">×<b class="num">2</b>箱</span></div>
+        <div class="it-ph"><img src="img/item/pocket.jpg" alt="ポケット優光泉15包入り" loading="lazy"><span class="it-q">×<b class="num">3</b>箱</span></div>
         <h4>ポケット優光泉<small>15包入り</small></h4>
         <p>1回に飲む量がわかりやすい個包装タイプ。会社や旅行にも持ち歩きやすい！</p>
       </li>
       <li class="it">
-        <div class="it-ph"><img src="img/item/otameshi.jpg" alt="4種お試しセット8包入り" loading="lazy"><span class="it-q">×<b class="num">1</b>箱</span></div>
-        <h4>4種お試しセット<small>8包入り</small></h4>
-        <p>スタンダード・梅・濃縮和漢発酵・ザクローズが2包ずつ。お味を試しやすいセットです。</p>
+        <div class="it-ph"><span class="it-tbd">画像準備中</span><span class="it-q">×<b class="num">1</b>箱</span></div>
+        <h4>酵素ゼリー<small>15包入り</small></h4>
       </li>
       <li class="it">
-        <div class="it-ph"><img src="img/item/kuwa.jpg" alt="くわタブレット" loading="lazy"><span class="it-q">×<b class="num">2</b>袋</span></div>
+        <div class="it-ph"><img src="img/item/kuwa.jpg" alt="くわタブレット" loading="lazy"><span class="it-q">×<b class="num">1</b>袋</span></div>
         <h4>くわタブレット</h4>
         <p>5粒あたり有胞子性乳酸菌を1億個配合したタブレットです。</p>
       </li>
       <li class="it">
-        <div class="it-ph"><img src="img/item/jugo.jpg" alt="国産十五穀米" loading="lazy"><span class="it-q">×<b class="num">1</b>個</span></div>
-        <h4>国産十五穀米</h4>
-        <p>農薬不使用の国産原料100%。15種類の穀物・豆をブレンドしています。</p>
+        <div class="it-ph"><span class="it-tbd">画像準備中</span><span class="it-q">×<b class="num">1</b>個</span></div>
+        <h4>目盛付きコップ</h4>
+      </li>
+      <li class="it">
+        <div class="it-ph"><img src="img/item/pocket.jpg" alt="ポケット優光泉10包入り" loading="lazy"><span class="it-q">×<b class="num">1</b>箱</span></div>
+        <h4>ポケット優光泉<small>10包入り</small></h4>
+        <p>1回に飲む量がわかりやすい個包装タイプ。会社や旅行にも持ち歩きやすい！</p>
+      </li>
+      <li class="it">
+        <div class="it-ph"><span class="it-tbd">画像準備中</span><span class="it-q">×<b class="num">1</b>個</span></div>
+        <h4>充実雑穀</h4>
+      </li>
+      <li class="it">
+        <div class="it-ph"><img src="img/item/miso.jpg" alt="有機立科みそ汁" loading="lazy"><span class="it-q">×<b class="num">2</b>個</span></div>
+        <h4>有機立科みそ汁</h4>
+        <p>お湯を注ぐだけの簡単みそ汁。有機立科米みそを使用しています。</p>
+      </li>
+      <li class="it">
+        <div class="it-ph"><span class="it-tbd">画像準備中</span><span class="it-q">×<b class="num">1</b>個</span></div>
+        <h4>雑穀入り<br>発芽玄米ごはん</h4>
       </li>
     </ul>
   </div>
@@ -520,27 +536,12 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
   </div>
   <a class="cta" href="https://item.rakuten.co.jp/danjiki-dojo/2021f_1/">福袋ブロンズを購入する</a>
   <div class="contents">
-    <p class="contents-hd">気になるセットの内容は？<span>全<b class="num">7</b>点</span></p>
+    <p class="contents-hd">気になるセットの内容は？<span>全<b class="num">5</b>点</span></p>
     <ul class="items">
       <li class="it tall">
-        <div class="it-ph"><img src="img/item/standard.jpg" alt="優光泉 600mlスタンダード" loading="lazy"><span class="it-q">×<b class="num">2</b>本</span></div>
-        <h4>優光泉 600ml<small>スタンダード</small></h4>
+        <div class="it-ph"><img src="img/item/standard.jpg" alt="優光泉 600mlボトル" loading="lazy"><span class="it-q">×<b class="num">2</b>本</span></div>
+        <h4>優光泉 600ml<small>ボトル</small></h4>
         <p>まろやかな甘さが人気。フルーツや野菜本来の甘味を生かした素朴な味のロングセラーです。</p>
-      </li>
-      <li class="it tall">
-        <div class="it-ph"><img src="img/item/mikan.jpg" alt="優光泉 600mlミカン味" loading="lazy"><span class="it-q">×<b class="num">1</b>本</span></div>
-        <h4>優光泉 600ml<small>ミカン味</small></h4>
-        <p>ほんのり甘く、酸味は控えめ。毎日続けやすいフルーティーなフレーバーです。</p>
-      </li>
-      <li class="it">
-        <div class="it-ph"><img src="img/item/pocket.jpg" alt="ポケット優光泉15包入り" loading="lazy"><span class="it-q">×<b class="num">1</b>箱</span></div>
-        <h4>ポケット優光泉<small>15包入り</small></h4>
-        <p>1回に飲む量がわかりやすい個包装タイプ。会社や旅行にも持ち歩きやすい！</p>
-      </li>
-      <li class="it">
-        <div class="it-ph"><img src="img/item/otameshi.jpg" alt="4種お試しセット8包入り" loading="lazy"><span class="it-q">×<b class="num">1</b>箱</span></div>
-        <h4>4種お試しセット<small>8包入り</small></h4>
-        <p>スタンダード・梅・濃縮和漢発酵・ザクローズが2包ずつ。お味を試しやすいセットです。</p>
       </li>
       <li class="it">
         <div class="it-ph"><img src="img/item/kuwa.jpg" alt="くわタブレット" loading="lazy"><span class="it-q">×<b class="num">1</b>袋</span></div>
@@ -548,9 +549,13 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
         <p>5粒あたり有胞子性乳酸菌を1億個配合したタブレットです。</p>
       </li>
       <li class="it">
-        <div class="it-ph"><img src="img/item/jugo.jpg" alt="国産十五穀米" loading="lazy"><span class="it-q">×<b class="num">1</b>個</span></div>
-        <h4>国産十五穀米</h4>
-        <p>農薬不使用の国産原料100%。15種類の穀物・豆をブレンドしています。</p>
+        <div class="it-ph"><span class="it-tbd">画像準備中</span><span class="it-q">×<b class="num">1</b>袋</span></div>
+        <h4>酵素ゼリー<small>6包入り</small></h4>
+      </li>
+      <li class="it">
+        <div class="it-ph"><img src="img/item/pocket.jpg" alt="ポケット優光泉10包入り" loading="lazy"><span class="it-q">×<b class="num">1</b>箱</span></div>
+        <h4>ポケット優光泉<small>10包入り</small></h4>
+        <p>1回に飲む量がわかりやすい個包装タイプ。会社や旅行にも持ち歩きやすい！</p>
       </li>
     </ul>
   </div>
@@ -566,9 +571,9 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
 <section class="sec">
   <div class="head"><p class="en">LINE UP</p><h2>あなたにぴったりの<br>福袋はどれ？</h2></div>
   <div class="ltiles">
-    <a class="ltile" href="https://item.rakuten.co.jp/danjiki-dojo/2021f_3/"><div class="ph"><img src="img/thumb_gold.jpg" alt=""></div><p class="lt-nm">福袋ゴールド</p><p class="lt-pr"><span class="num">33<span class="cm">,</span>000</span>円<small>(税込)</small></p><p class="lt-n">17点入り</p></a>
-    <a class="ltile" href="https://item.rakuten.co.jp/danjiki-dojo/2021f_2/"><div class="ph"><img src="img/thumb_silver.jpg" alt=""></div><p class="lt-nm">福袋シルバー</p><p class="lt-pr"><span class="num">25<span class="cm">,</span>000</span>円<small>(税込)</small></p><p class="lt-n">11点入り</p></a>
-    <a class="ltile" href="https://item.rakuten.co.jp/danjiki-dojo/2021f_1/"><div class="ph"><img src="img/thumb_bronze.jpg" alt=""></div><p class="lt-nm">福袋ブロンズ</p><p class="lt-pr"><span class="num">17<span class="cm">,</span>000</span>円<small>(税込)</small></p><p class="lt-n">7点入り</p></a>
+    <a class="ltile" href="https://item.rakuten.co.jp/danjiki-dojo/2021f_3/"><div class="ph"><img src="img/thumb_gold.jpg" alt=""></div><p class="lt-nm">福袋ゴールド</p><p class="lt-pr"><span class="num">34<span class="cm">,</span>000</span>円<small>(税込)</small></p><p class="lt-n">21点入り</p></a>
+    <a class="ltile" href="https://item.rakuten.co.jp/danjiki-dojo/2021f_2/"><div class="ph"><img src="img/thumb_silver.jpg" alt=""></div><p class="lt-nm">福袋シルバー</p><p class="lt-pr"><span class="num">25<span class="cm">,</span>000</span>円<small>(税込)</small></p><p class="lt-n">15点入り</p></a>
+    <a class="ltile" href="https://item.rakuten.co.jp/danjiki-dojo/2021f_1/"><div class="ph"><img src="img/thumb_bronze.jpg" alt=""></div><p class="lt-nm">福袋ブロンズ</p><p class="lt-pr"><span class="num">10<span class="cm">,</span>800</span>円<small>(税込)</small></p><p class="lt-n">5点入り</p></a>
   </div>
 </section>
 
