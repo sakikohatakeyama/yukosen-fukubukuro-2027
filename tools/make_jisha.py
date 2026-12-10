@@ -74,7 +74,6 @@ SEC = f'''<!-- SPECIAL -->
   <a class="cta" href="{URL['special']}">福袋スペシャルを購入する</a>
   <div class="contents">
     <p class="contents-hd">気になるセットの内容は？<span>全<b class="num">5</b>点</span></p>
-    <div class="aji-box"><p class="aji-box-ttl">福袋でもお味が選べます！</p><p class="aji-box-tx"><b>600mlボトル</b>と<b>ポケット優光泉15包</b>は<br>お好きな味をお選びいただけます。</p><div class="aji-box-ph"><img src="img/aji_bottles.jpg" alt="優光泉600mlボトル 4種類の味" loading="lazy"><img src="img/aji_boxes.jpg" alt="ポケット優光泉15包 4種類の味" loading="lazy"></div><p class="aji-box-sub">＼ 選べるお味はこの4種類 ／</p><ul class="aji-pills"><li class="p1">スタンダード</li><li class="p2">梅</li><li class="p3">ザクローズ</li><li class="p4">ミカン</li></ul><p class="aji-box-sm">※和漢は在庫の関係上お選びいただけません。</p></div>
     <ul class="items">
       <li class="it tall">
         <div class="it-ph"><img src="img/item/bottle_aji.jpg" alt="優光泉 600mlボトル" loading="lazy"><span class="it-aji">味が選べる</span><span class="it-q">×<b class="num">1</b>本</span></div>
