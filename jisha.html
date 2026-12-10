@@ -83,12 +83,12 @@ span.cm{display:inline!important;font-size:.72em!important;margin:0 .02em!import
 .cmp .h-b{background:linear-gradient(180deg,#c98a5a,#9a5e34)}
 .cmp tbody th{text-align:left;padding:2px 4px 2px 6px;font-weight:700}
 .cth{display:flex;align-items:center;gap:5px}
-.cimg{flex:0 0 30px;height:40px;display:flex;align-items:center;justify-content:center}
-.cimg img{max-width:30px;max-height:40px;width:auto;height:auto}
+.cimg{flex:0 0 40px;height:40px;display:flex;align-items:center;justify-content:center}
+.cimg img{max-width:40px;max-height:40px;width:auto;height:auto}
 .cnm{font-size:13px;color:var(--ink);line-height:1.25;white-space:nowrap;letter-spacing:-.02em}
 .cnm small{display:block;font-size:11px;color:var(--red);font-weight:700}
 .cnm .aji{display:inline-block;margin-top:2px;padding:1px 6px;border-radius:9px;background:var(--red);color:#fff;font-style:normal;font-size:9.5px;font-weight:700;line-height:1.5;letter-spacing:0}
-.cimg.c-multi{flex-basis:40px}.cimg.c-multi img{max-width:40px}
+
 .cmp td.o{color:var(--red);font-weight:700;font-size:13px}
 .cmp td.o b{font-size:19px;margin-right:1px}
 .cmp td.x{color:#c6b9a6;font-size:16px}
@@ -176,25 +176,22 @@ span.cm{display:inline!important;font-size:.72em!important;margin:0 .02em!import
 .aji-box-warn b{color:var(--red)}
 .aji-box-sm{margin-top:6px;font-size:10.5px;color:#8a7d70}
 .it-em{color:#b0281e;font-weight:700}
-.cmp-note{margin:0;padding:12px 12px 16px;text-align:center}
-.aji-btn{display:inline-flex;align-items:center;gap:6px;padding:9px 12px 9px 10px;border:2px solid var(--red);border-radius:30px;background:#fff;color:var(--red);font:inherit;font-size:12.5px;font-weight:700;line-height:1.3;cursor:pointer;box-shadow:0 3px 0 #b30f0a33;animation:ajiPulse 2.2s ease-in-out infinite}
-.aji-btn:active{transform:translateY(2px);box-shadow:none}
-.aji-btn-ic{flex:0 0 20px;height:20px;border-radius:50%;background:var(--red);color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center}
-.aji-btn-tap{margin-left:2px;padding:2px 7px;border-radius:10px;background:var(--red);color:#fff;font-size:10px}
-.aji-btn-tap::after{content:"";display:inline-block;margin-left:3px;border-left:5px solid #fff;border-top:4px solid transparent;border-bottom:4px solid transparent;vertical-align:0}
-@keyframes ajiPulse{0%,100%{box-shadow:0 3px 0 #b30f0a33,0 0 0 0 rgba(204,0,0,.35)}50%{box-shadow:0 3px 0 #b30f0a33,0 0 0 6px rgba(204,0,0,0)}}
-.aji-modal{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:16px}
-.aji-modal[hidden]{display:none}
-.aji-modal-bg{position:absolute;inset:0;background:rgba(30,10,5,.6)}
-.aji-modal-box{position:relative;width:100%;max-width:420px;max-height:86vh;overflow:auto;background:#fff;border-radius:14px;border:3px solid #d8b25a;padding:22px 18px 18px;color:#3a2a1e;font-size:13px;line-height:1.7}
-.aji-close{position:absolute;top:6px;right:8px;width:34px;height:34px;border:0;background:none;font-size:26px;line-height:1;color:#8a7d70;cursor:pointer}
-.aji-ttl{text-align:center;font-size:17px;font-weight:900;color:var(--red);margin-bottom:12px}
-.aji-sec{background:#fff8ee;border-radius:10px;padding:12px;text-align:center}
-.aji-sec+.aji-sec{margin-top:12px}
-.aji-sec img{display:block;height:92px;width:auto;margin:6px auto 8px}
-.aji-h{display:inline-block;padding:2px 12px;border-radius:14px;background:var(--red);color:#fff;font-weight:700;font-size:12.5px}
-.aji-h.g{background:#b8892a}
-.aji-sm{font-size:11px;color:#8a7d70;margin-top:2px}
+.cmp-launch-wrap{margin:28px 0 0;text-align:center}
+.cmp-launch{position:relative;display:block;width:100%;padding:16px 12px 14px;border:0;border-radius:12px;background:var(--brown);color:#fff;font:inherit;cursor:pointer;box-shadow:0 4px 0 #3a2210;text-align:center}
+.cmp-launch:active{transform:translateY(3px);box-shadow:0 1px 0 #3a2210}
+.cl-ttl{display:block;font-size:20px;font-weight:900;letter-spacing:.06em}
+.cl-sub{display:block;margin-top:4px;font-size:12px;opacity:.9;line-height:1.5}
+.cl-tap{display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:6px 16px;border-radius:20px;background:#fff;color:var(--red);font-size:13px;font-weight:900;animation:clPulse 1.8s ease-in-out infinite}
+.cl-tap::after{content:"";border-left:7px solid var(--red);border-top:5px solid transparent;border-bottom:5px solid transparent}
+@keyframes clPulse{0%,100%{box-shadow:0 0 0 0 rgba(255,255,255,.7)}50%{box-shadow:0 0 0 7px rgba(255,255,255,0)}}
+.pop-modal{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:12px}
+.pop-modal[hidden]{display:none}
+.pop-bg{position:absolute;inset:0;background:rgba(30,10,5,.65)}
+.pop-box{position:relative;width:100%;max-width:480px;max-height:90vh;overflow:auto;-webkit-overflow-scrolling:touch;border-radius:12px;background:#fff}
+.pop-box .cmp{margin:0;border:0;border-radius:0}
+.pop-close{position:absolute;top:2px;right:4px;z-index:2;width:38px;height:38px;border:0;background:none;color:#fff;font-size:28px;line-height:1;cursor:pointer}
+.cmp-note{margin:0;padding:10px 12px 16px;font-size:10px;line-height:1.6;color:#5a4a3c}
+.cmp-note p+p{margin-top:4px}
 
 /* lineup tiles */
 .ltiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
@@ -459,6 +456,17 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
     <a class="ltile" href="#special"><div class="ph ph-sp"><span>福袋<br>スペシャル</span><small>画像準備中</small></div><p class="lt-nm">福袋スペシャル</p><p class="lt-pr"><span class="num">5<span class="cm">,</span>000</span>円<small>(税込)</small></p><p class="lt-n">5点入り</p></a>
   </div>
 
+  <div class="cmp-launch-wrap" id="cmp-top">
+    <button type="button" class="cmp-launch" data-open="cmpModal">
+      <span class="cl-ttl">4つの福袋 中身くらべ</span>
+      <span class="cl-sub">ゴールド・シルバー・ブロンズの中身を<br>ひと目でくらべられます</span>
+      <span class="cl-tap">タップして表を見る</span>
+    </button>
+  </div>
+  <div class="pop-modal" id="cmpModal" role="dialog" aria-modal="true" aria-label="4つの福袋 中身くらべ" hidden>
+    <div class="pop-bg" data-close></div>
+    <div class="pop-box">
+      <button type="button" class="pop-close" data-close aria-label="閉じる">×</button>
   <div class="cmp" id="cmp">
     <p class="cmp-ttl">4つの福袋 中身くらべ</p>
     <table>
@@ -482,7 +490,10 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
       </tbody>
     </table>
     <div class="cmp-note">
-      <button type="button" class="aji-btn" data-open="ajiModal"><span class="aji-btn-ic">？</span>選べる味・5種お試しセットについて<span class="aji-btn-tap">タップ</span></button>
+      <p>※優光泉600mlボトル・ポケット優光泉15包は、4種類の味から1つお選びいただけます。（スタンダード・梅・ザクローズ・ミカン）和漢は在庫の関係上お選びいただけません。</p>
+      <p>※ポケット優光泉10包は、5種お試しセットです！スタンダード・梅・濃縮和漢発酵・ザクローズ・ミカンが2包ずつ。お味を試しやすいセットです。</p>
+    </div>
+  </div>
     </div>
   </div>
 </section>
@@ -784,31 +795,14 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
   draw();
 })();
 </script>
-<div class="aji-modal" id="ajiModal" role="dialog" aria-modal="true" aria-labelledby="ajiTtl" hidden>
-  <div class="aji-modal-bg" data-close></div>
-  <div class="aji-modal-box">
-    <button type="button" class="aji-close" data-close aria-label="閉じる">×</button>
-    <p class="aji-ttl" id="ajiTtl">選べる味・5種お試しセット</p>
-    <div class="aji-sec">
-      <p class="aji-h">4種類の味から選べる</p>
-      <img src="img/cut/pocket15s.png" alt="スタンダード・梅・ザクローズ・ミカン" loading="lazy">
-      <p>優光泉600mlボトル・ポケット優光泉15包は、4種類の味から1つお選びいただけます。<br>（スタンダード・梅・ザクローズ・ミカン）</p>
-      <p class="aji-sm">※和漢は在庫の関係上お選びいただけません。</p>
-    </div>
-    <div class="aji-sec">
-      <p class="aji-h g">ポケット優光泉10包は5種お試しセット</p>
-      <img src="img/cut/pocket10s.png" alt="スタンダード・梅・濃縮和漢発酵・ザクローズ・ミカン" loading="lazy">
-      <p>スタンダード・梅・濃縮和漢発酵・ザクローズ・ミカンが2包ずつ。お味を試しやすいセットです。</p>
-    </div>
-  </div>
-</div>
 <script>
-(function(){var m=document.getElementById('ajiModal');if(!m)return;
-function op(){m.hidden=false;document.body.style.overflow='hidden';}
-function cl(){m.hidden=true;document.body.style.overflow='';}
-document.querySelectorAll('[data-open="ajiModal"]').forEach(function(b){b.addEventListener('click',op);});
-m.querySelectorAll('[data-close]').forEach(function(b){b.addEventListener('click',cl);});
-document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)cl();});})();
+(function(){var ms=document.querySelectorAll('.pop-modal');
+ms.forEach(function(m){document.body.appendChild(m);
+ m.querySelectorAll('[data-close]').forEach(function(b){b.addEventListener('click',function(){m.hidden=true;document.body.style.overflow='';});});});
+function op(id){var m=document.getElementById(id);if(!m)return;m.hidden=false;document.body.style.overflow='hidden';var bx=m.querySelector('.pop-box');if(bx)bx.scrollTop=0;}
+document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){op(b.getAttribute('data-open'));});});
+document.querySelectorAll('a[href="#cmp"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var t=document.getElementById('cmp-top');if(t)t.scrollIntoView({block:'center'});setTimeout(function(){op('cmpModal');},250);});});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')ms.forEach(function(m){m.hidden=true;});document.body.style.overflow='';});})();
 </script>
 </body>
 </html>
