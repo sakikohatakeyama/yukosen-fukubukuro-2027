@@ -86,7 +86,7 @@ SEC = f'''<!-- SPECIAL -->
         <p>1回に飲む量がわかりやすい個包装タイプ。会社や旅行にも持ち歩きやすい！</p>
       </li>
       <li class="it">
-        <div class="it-ph"><img src="img/item/jelly6.jpg" alt="酵素ゼリー6包入り" loading="lazy"><span class="it-q">×<b class="num">1</b>箱</span></div>
+        <div class="it-ph"><img src="img/item/jelly6.jpg" alt="酵素ゼリー6包入り" loading="lazy"><span class="it-aji ora">置き換えに</span><span class="it-q">×<b class="num">1</b>箱</span></div>
         <h4>酵素ゼリー<small>6包入り</small></h4>
       </li>
       <li class="it">
