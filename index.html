@@ -161,7 +161,21 @@ span.cm{display:inline!important;font-size:.72em!important;margin:0 .02em!import
 .it-new{position:absolute;left:6px;top:6px;z-index:1;background:#f08a1c;color:#fff;font-size:11px;font-weight:700;border-radius:3px;padding:0 6px;line-height:1.7}
 .it h4{font-size:14.5px;color:var(--brown);line-height:1.35;margin-top:7px}
 .it h4 small{display:block;font-size:12px;color:var(--red);font-weight:700}
-.it p{font-size:12px;line-height:1.6;margin-top:3px;color:#5a4a3c}
+.it{display:flex;flex-direction:column}
+.it>p{display:none}
+.it-more{margin-top:auto;align-self:stretch;display:flex;align-items:center;justify-content:center;gap:5px;margin-top:8px;padding:6px 4px;border:1.5px solid var(--red);border-radius:20px;background:#fff;color:var(--red);font:inherit;font-size:12px;font-weight:700;cursor:pointer}
+.it h4{flex:1}
+.it-more::before{content:"＋";display:inline-flex;align-items:center;justify-content:center;width:15px;height:15px;border-radius:50%;background:var(--red);color:#fff;font-size:11px;line-height:1}
+.it-more:active{background:#fdeceb}
+.itm-box{max-width:400px;padding:0 0 18px}
+.itm-ph{position:relative;aspect-ratio:324/225;background:#fff;border-bottom:1px solid #efe5d2}
+.itm-ph img{width:100%;height:100%;object-fit:cover}
+.itm-ph .it-q,.itm-ph .it-aji{font-size:12px}
+.itm-ph .it-q b{font-size:20px}
+.itm-nm{margin:14px 18px 0;font-size:18px;line-height:1.35;color:var(--brown);font-weight:700}
+.itm-nm small{display:block;font-size:13px;color:var(--red)}
+.itm-tx{margin:8px 18px 0;font-size:14px;line-height:1.8;color:#4a3c30}
+.itm-box .pop-close{color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.6)}
 .aji-box{margin:0 0 16px;padding:16px 12px 14px;background:#fffaf0;border:2px solid #d8b25a;border-radius:12px;text-align:center}
 .aji-box-ttl{display:inline-block;margin:-4px 0 10px;padding:4px 16px;border-radius:20px;background:var(--red);color:#fff;font-size:15px;font-weight:900;letter-spacing:.04em}
 .aji-box-tx{font-size:14px;line-height:1.6;color:#3a2a1e;margin-bottom:10px}
@@ -516,42 +530,55 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
         <div class="it-ph"><img src="img/item/bottle_aji.jpg" alt="優光泉 600mlボトル" loading="lazy"><span class="it-aji">味が選べる</span><span class="it-q">×<b class="num">8</b>本</span></div>
         <h4>優光泉 600ml<small>ボトル</small></h4>
         <p>まろやかな甘さが人気。フルーツや野菜本来の甘味を生かした素朴な味のロングセラーです。</p>
+        <button type="button" class="it-more">アイテムの詳細</button>
       </li>
       <li class="it">
         <div class="it-ph"><img src="img/item/pocket.jpg" alt="ポケット優光泉15包入り" loading="lazy"><span class="it-aji">味が選べる</span><span class="it-q">×<b class="num">3</b>箱</span></div>
         <h4>ポケット優光泉<small>15包入り</small></h4>
         <p>1回に飲む量がわかりやすい個包装タイプ。会社や旅行にも持ち歩きやすい！</p>
+        <button type="button" class="it-more">アイテムの詳細</button>
       </li>
       <li class="it">
         <div class="it-ph"><img src="img/item/jelly15.jpg" alt="酵素ゼリー15包入り" loading="lazy"><span class="it-aji ora">置き換えに</span><span class="it-q">×<b class="num">1</b>箱</span></div>
         <h4>酵素ゼリー<small>15包入り</small></h4>
+        <p>1包ずつ食べきりやすい個包装の酵素ゼリー。食事の置き換えやおやつにぴったりです。</p>
+        <button type="button" class="it-more">アイテムの詳細</button>
       </li>
       <li class="it">
         <div class="it-ph"><img src="img/item/kuwa.jpg" alt="くわタブレット" loading="lazy"><span class="it-aji tea">毎日の習慣に</span><span class="it-q">×<b class="num">2</b>袋</span></div>
         <h4>くわタブレット</h4>
         <p>5粒あたり有胞子性乳酸菌を1億個配合したタブレットです。</p>
+        <button type="button" class="it-more">アイテムの詳細</button>
       </li>
       <li class="it">
         <div class="it-ph"><img src="img/item/cup.jpg" alt="目盛付きコップ" loading="lazy"><span class="it-aji tea">計量に便利</span><span class="it-q">×<b class="num">1</b>個</span></div>
         <h4>目盛付きコップ</h4>
+        <p>優光泉を飲む量が目盛りでひと目でわかる、ハローキティデザインのコップです。</p>
+        <button type="button" class="it-more">アイテムの詳細</button>
       </li>
       <li class="it">
         <div class="it-ph"><img src="img/item/pocket10.jpg" alt="ポケット優光泉10包入り" loading="lazy"><span class="it-aji gld">飲み比べに</span><span class="it-q">×<b class="num">1</b>箱</span></div>
         <h4>ポケット優光泉<small>10包入り</small></h4>
         <p><b class="it-em">5種お試しセット！</b>スタンダード・梅・濃縮和漢発酵・ザクローズ・ミカンが2包ずつ。お味を試しやすいセットです。</p>
+        <button type="button" class="it-more">アイテムの詳細</button>
       </li>
       <li class="it">
         <div class="it-ph"><img src="img/item/zakkoku.jpg" alt="充実雑穀" loading="lazy"><span class="it-aji kai">回復食に</span><span class="it-q">×<b class="num">1</b>個</span></div>
         <h4>充実雑穀</h4>
+        <p>いつものごはんに混ぜて炊くだけの雑穀ミックス。ファスティング明けの回復食にもおすすめです。</p>
+        <button type="button" class="it-more">アイテムの詳細</button>
       </li>
       <li class="it">
         <div class="it-ph"><img src="img/item/miso.jpg" alt="有機立科みそ汁" loading="lazy"><span class="it-aji kai">回復食に</span><span class="it-q">×<b class="num">2</b>個</span></div>
         <h4>有機立科みそ汁</h4>
         <p>お湯を注ぐだけの簡単みそ汁。有機立科米みそを使用しています。</p>
+        <button type="button" class="it-more">アイテムの詳細</button>
       </li>
       <li class="it">
         <div class="it-ph"><img src="img/item/genmai.jpg" alt="雑穀入り発芽玄米ごはん" loading="lazy"><span class="it-aji kai">回復食に</span><span class="it-q">×<b class="num">2</b>個</span></div>
         <h4>雑穀入り<br>発芽玄米ごはん</h4>
+        <p>温めるだけで食べられるパックごはん。発芽玄米と雑穀入りで、回復食にも手軽に使えます。</p>
+        <button type="button" class="it-more">アイテムの詳細</button>
       </li>
     </ul>
   </div>
@@ -572,42 +599,55 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
         <div class="it-ph"><img src="img/item/bottle_aji.jpg" alt="優光泉 600mlボトル" loading="lazy"><span class="it-aji">味が選べる</span><span class="it-q">×<b class="num">4</b>本</span></div>
         <h4>優光泉 600ml<small>ボトル</small></h4>
         <p>まろやかな甘さが人気。フルーツや野菜本来の甘味を生かした素朴な味のロングセラーです。</p>
+        <button type="button" class="it-more">アイテムの詳細</button>
       </li>
       <li class="it">
         <div class="it-ph"><img src="img/item/pocket.jpg" alt="ポケット優光泉15包入り" loading="lazy"><span class="it-aji">味が選べる</span><span class="it-q">×<b class="num">3</b>箱</span></div>
         <h4>ポケット優光泉<small>15包入り</small></h4>
         <p>1回に飲む量がわかりやすい個包装タイプ。会社や旅行にも持ち歩きやすい！</p>
+        <button type="button" class="it-more">アイテムの詳細</button>
       </li>
       <li class="it">
         <div class="it-ph"><img src="img/item/jelly15.jpg" alt="酵素ゼリー15包入り" loading="lazy"><span class="it-aji ora">置き換えに</span><span class="it-q">×<b class="num">1</b>箱</span></div>
         <h4>酵素ゼリー<small>15包入り</small></h4>
+        <p>1包ずつ食べきりやすい個包装の酵素ゼリー。食事の置き換えやおやつにぴったりです。</p>
+        <button type="button" class="it-more">アイテムの詳細</button>
       </li>
       <li class="it">
         <div class="it-ph"><img src="img/item/kuwa.jpg" alt="くわタブレット" loading="lazy"><span class="it-aji tea">毎日の習慣に</span><span class="it-q">×<b class="num">1</b>袋</span></div>
         <h4>くわタブレット</h4>
         <p>5粒あたり有胞子性乳酸菌を1億個配合したタブレットです。</p>
+        <button type="button" class="it-more">アイテムの詳細</button>
       </li>
       <li class="it">
         <div class="it-ph"><img src="img/item/cup.jpg" alt="目盛付きコップ" loading="lazy"><span class="it-aji tea">計量に便利</span><span class="it-q">×<b class="num">1</b>個</span></div>
         <h4>目盛付きコップ</h4>
+        <p>優光泉を飲む量が目盛りでひと目でわかる、ハローキティデザインのコップです。</p>
+        <button type="button" class="it-more">アイテムの詳細</button>
       </li>
       <li class="it">
         <div class="it-ph"><img src="img/item/pocket10.jpg" alt="ポケット優光泉10包入り" loading="lazy"><span class="it-aji gld">飲み比べに</span><span class="it-q">×<b class="num">1</b>箱</span></div>
         <h4>ポケット優光泉<small>10包入り</small></h4>
         <p><b class="it-em">5種お試しセット！</b>スタンダード・梅・濃縮和漢発酵・ザクローズ・ミカンが2包ずつ。お味を試しやすいセットです。</p>
+        <button type="button" class="it-more">アイテムの詳細</button>
       </li>
       <li class="it">
         <div class="it-ph"><img src="img/item/zakkoku.jpg" alt="充実雑穀" loading="lazy"><span class="it-aji kai">回復食に</span><span class="it-q">×<b class="num">1</b>個</span></div>
         <h4>充実雑穀</h4>
+        <p>いつものごはんに混ぜて炊くだけの雑穀ミックス。ファスティング明けの回復食にもおすすめです。</p>
+        <button type="button" class="it-more">アイテムの詳細</button>
       </li>
       <li class="it">
         <div class="it-ph"><img src="img/item/miso.jpg" alt="有機立科みそ汁" loading="lazy"><span class="it-aji kai">回復食に</span><span class="it-q">×<b class="num">2</b>個</span></div>
         <h4>有機立科みそ汁</h4>
         <p>お湯を注ぐだけの簡単みそ汁。有機立科米みそを使用しています。</p>
+        <button type="button" class="it-more">アイテムの詳細</button>
       </li>
       <li class="it">
         <div class="it-ph"><img src="img/item/genmai.jpg" alt="雑穀入り発芽玄米ごはん" loading="lazy"><span class="it-aji kai">回復食に</span><span class="it-q">×<b class="num">1</b>個</span></div>
         <h4>雑穀入り<br>発芽玄米ごはん</h4>
+        <p>温めるだけで食べられるパックごはん。発芽玄米と雑穀入りで、回復食にも手軽に使えます。</p>
+        <button type="button" class="it-more">アイテムの詳細</button>
       </li>
     </ul>
   </div>
@@ -628,20 +668,25 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
         <div class="it-ph"><img src="img/item/bottle_aji.jpg" alt="優光泉 600mlボトル" loading="lazy"><span class="it-aji">味が選べる</span><span class="it-q">×<b class="num">2</b>本</span></div>
         <h4>優光泉 600ml<small>ボトル</small></h4>
         <p>まろやかな甘さが人気。フルーツや野菜本来の甘味を生かした素朴な味のロングセラーです。</p>
+        <button type="button" class="it-more">アイテムの詳細</button>
       </li>
       <li class="it">
         <div class="it-ph"><img src="img/item/kuwa.jpg" alt="くわタブレット" loading="lazy"><span class="it-aji tea">毎日の習慣に</span><span class="it-q">×<b class="num">1</b>袋</span></div>
         <h4>くわタブレット</h4>
         <p>5粒あたり有胞子性乳酸菌を1億個配合したタブレットです。</p>
+        <button type="button" class="it-more">アイテムの詳細</button>
       </li>
       <li class="it">
         <div class="it-ph"><img src="img/item/jelly6.jpg" alt="酵素ゼリー6包入り" loading="lazy"><span class="it-aji ora">置き換えに</span><span class="it-q">×<b class="num">1</b>箱</span></div>
         <h4>酵素ゼリー<small>6包入り</small></h4>
+        <p>1包ずつ食べきりやすい個包装の酵素ゼリー。食事の置き換えやおやつにぴったりです。</p>
+        <button type="button" class="it-more">アイテムの詳細</button>
       </li>
       <li class="it">
         <div class="it-ph"><img src="img/item/pocket10.jpg" alt="ポケット優光泉10包入り" loading="lazy"><span class="it-aji gld">飲み比べに</span><span class="it-q">×<b class="num">1</b>箱</span></div>
         <h4>ポケット優光泉<small>10包入り</small></h4>
         <p><b class="it-em">5種お試しセット！</b>スタンダード・梅・濃縮和漢発酵・ザクローズ・ミカンが2包ずつ。お味を試しやすいセットです。</p>
+        <button type="button" class="it-more">アイテムの詳細</button>
       </li>
     </ul>
   </div>
@@ -760,6 +805,25 @@ function op(id){var m=document.getElementById(id);if(!m)return;m.hidden=false;do
 document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){op(b.getAttribute('data-open'));});});
 document.querySelectorAll('a[href="#cmp"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var t=document.getElementById('cmp-top');if(t)t.scrollIntoView({block:'center'});setTimeout(function(){op('cmpModal');},250);});});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')ms.forEach(function(m){m.hidden=true;});document.body.style.overflow='';});})();
+</script>
+<div class="pop-modal" id="itemModal" role="dialog" aria-modal="true" aria-label="アイテムの詳細" hidden>
+  <div class="pop-bg" data-close></div>
+  <div class="pop-box itm-box">
+    <button type="button" class="pop-close" data-close aria-label="閉じる">×</button>
+    <div class="itm-ph"></div><p class="itm-nm"></p><p class="itm-tx"></p>
+  </div>
+</div>
+<script>
+(function(){var m=document.getElementById('itemModal');
+function cl(){m.hidden=true;document.body.style.overflow='';}
+m.querySelectorAll('[data-close]').forEach(function(b){b.addEventListener('click',cl);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')cl();});
+document.addEventListener('click',function(e){var b=e.target.closest('.it-more');if(!b)return;var li=b.closest('.it');
+ var ph=li.querySelector('.it-ph').cloneNode(true);ph.className='itm-ph';ph.querySelectorAll('img').forEach(function(i){i.removeAttribute('loading');});
+ var box=m.querySelector('.itm-ph');box.replaceWith(ph);
+ m.querySelector('.itm-nm').innerHTML=li.querySelector('h4').innerHTML.replace('<br>','');
+ var p=li.querySelector(':scope>p');m.querySelector('.itm-tx').innerHTML=p?p.innerHTML:'';
+ m.hidden=false;document.body.style.overflow='hidden';});})();
 </script>
 </body>
 </html>

@@ -79,24 +79,31 @@ SEC = f'''<!-- SPECIAL -->
         <div class="it-ph"><img src="img/item/bottle_aji.jpg" alt="優光泉 600mlボトル" loading="lazy"><span class="it-aji">味が選べる</span><span class="it-q">×<b class="num">1</b>本</span></div>
         <h4>優光泉 600ml<small>ボトル</small></h4>
         <p>まろやかな甘さが人気。フルーツや野菜本来の甘味を生かした素朴な味のロングセラーです。</p>
+        <button type="button" class="it-more">アイテムの詳細</button>
       </li>
       <li class="it">
         <div class="it-ph"><img src="img/item/pocket.jpg" alt="ポケット優光泉15包入り" loading="lazy"><span class="it-aji">味が選べる</span><span class="it-q">×<b class="num">1</b>箱</span></div>
         <h4>ポケット優光泉<small>15包入り</small></h4>
         <p>1回に飲む量がわかりやすい個包装タイプ。会社や旅行にも持ち歩きやすい！</p>
+        <button type="button" class="it-more">アイテムの詳細</button>
       </li>
       <li class="it">
         <div class="it-ph"><img src="img/item/jelly6.jpg" alt="酵素ゼリー6包入り" loading="lazy"><span class="it-aji ora">置き換えに</span><span class="it-q">×<b class="num">1</b>箱</span></div>
         <h4>酵素ゼリー<small>6包入り</small></h4>
+        <p>1包ずつ食べきりやすい個包装の酵素ゼリー。食事の置き換えやおやつにぴったりです。</p>
+        <button type="button" class="it-more">アイテムの詳細</button>
       </li>
       <li class="it">
         <div class="it-ph"><span class="it-tbd">画像準備中</span><span class="it-q">×<b class="num">1</b>枚</span></div>
         <h4>クーポン<small>次回10%OFF</small></h4>
         <p>次回のお買い物で使える10%OFFクーポンです。</p>
+        <button type="button" class="it-more">アイテムの詳細</button>
       </li>
       <li class="it">
         <div class="it-ph"><span class="it-tbd">画像準備中</span><span class="it-q">×<b class="num">1</b>枚</span></div>
         <h4>ポイントシール</h4>
+        <p>※内容は準備中です。</p>
+        <button type="button" class="it-more">アイテムの詳細</button>
       </li>
     </ul>
   </div>
