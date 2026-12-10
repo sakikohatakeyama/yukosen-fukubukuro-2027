@@ -27,7 +27,7 @@ s = s.replace('3つの福袋 中身くらべ', '4つの福袋 中身くらべ').
 # メニューにスペシャル
 s = s.replace('<li><a href="#bronze">福袋ブロンズ</a></li>', '<li><a href="#bronze">福袋ブロンズ</a></li><li><a href="#special">福袋スペシャル</a></li>')
 # バッジ
-rep('<b class="num">39.8<i>%</i></b>', '<b class="num">48.4<i>%</i></b>')
+rep('<b class="num">39<i>%</i></b>', '<b class="num">48<i>%</i></b>')
 # FV価格に4つ目
 rep('<a href="#bronze"><span>ブロンズ</span><b class="num">10<span class="cm">,</span>800<small>円</small></b></a>',
     '<a href="#bronze"><span>ブロンズ</span><b class="num">10<span class="cm">,</span>800<small>円</small></b></a>\n        <a href="#special"><span>スペシャル</span><b class="num">5<span class="cm">,</span>000<small>円</small></b></a>')
@@ -49,7 +49,7 @@ def addcol(m):
     if 'class="sum"' in row:
         return row.replace('</tr>', '<td><b class="num">5<span class="cm">,</span>000</b>円</td></tr>')
     if '>割引率<' in row:
-        return row.replace('</tr>', '<td><b class="num">48.4</b>%</td></tr>')
+        return row.replace('</tr>', '<td><b class="num">48</b>%</td></tr>')
     if '>総商品数<' in row:
         return row.replace('</tr>', '<td><b class="num">5</b>点</td></tr>')
     for k, v in SP.items():
