@@ -43,13 +43,13 @@ assert s.count('福袋スペシャル</p>') == 2
 rep('<th class="h-b">ブロンズ</th></tr>', '<th class="h-b">ブロンズ</th><th class="h-sp">スペシャル</th></tr>')
 SP = {'優光泉 600ml<small>ボトル</small>': '<td class="o"><b class="num">1</b>本</td>',
       'ポケット優光泉<small>15包入り</small>': '<td class="o"><b class="num">1</b>箱</td>',
-      '酵素ゼリー<small>6包入り</small>': '<td class="o"><b class="num">1</b>袋</td>'}
+      '酵素ゼリー<small>6包入り</small>': '<td class="o"><b class="num">1</b>箱</td>'}
 def addcol(m):
     row = m.group(0)
     if 'class="sum"' in row:
         return row.replace('</tr>', '<td><b class="num">5<span class="cm">,</span>000</b>円</td></tr>')
-    if '>割引率<' in row:
-        return row.replace('</tr>', '<td><b class="num">48</b>%</td></tr>')
+    if '>おトク<' in row:
+        return row.replace('</tr>', '<td><b class="num">48</b>%<small>OFF</small></td></tr>')
     if '>総商品数<' in row:
         return row.replace('</tr>', '<td><b class="num">5</b>点</td></tr>')
     for k, v in SP.items():
@@ -86,7 +86,7 @@ SEC = f'''<!-- SPECIAL -->
         <p>1回に飲む量がわかりやすい個包装タイプ。会社や旅行にも持ち歩きやすい！</p>
       </li>
       <li class="it">
-        <div class="it-ph"><img src="img/item/jelly6.jpg" alt="酵素ゼリー6包入り" loading="lazy"><span class="it-q">×<b class="num">1</b>袋</span></div>
+        <div class="it-ph"><img src="img/item/jelly6.jpg" alt="酵素ゼリー6包入り" loading="lazy"><span class="it-q">×<b class="num">1</b>箱</span></div>
         <h4>酵素ゼリー<small>6包入り</small></h4>
       </li>
       <li class="it">
