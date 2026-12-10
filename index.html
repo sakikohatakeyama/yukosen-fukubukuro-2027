@@ -59,6 +59,11 @@ span.cm{display:inline!important;font-size:.72em!important;margin:0 .02em!import
 
 
 /* ---------- story ---------- */
+.scene{margin:0 -16px 26px;overflow:hidden}
+.scene-tr{display:flex;gap:8px;width:max-content;animation:sceneFlow 32s linear infinite}
+.scene-tr img{width:210px;height:140px;object-fit:cover;border-radius:8px;flex:none}
+@keyframes sceneFlow{to{transform:translateX(calc(-50% - 4px))}}
+@media (prefers-reduced-motion:reduce){.scene-tr{animation:none}}
 .story{padding:40px 16px 8px}
 .story-in{position:relative;background:#fff;border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:-6px;padding:34px 18px 32px;text-align:center}
 .story-in::before,.story-in::after{content:"";position:absolute;width:18px;height:18px;border:2px solid var(--red);transform:rotate(45deg);background:var(--cream)}
@@ -456,6 +461,7 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
 
 <!-- STORY -->
 <section class="story" id="story">
+  <div class="scene" aria-hidden="true"><div class="scene-tr"><img src="img/scene/s1.jpg" alt="" decoding="async"><img src="img/scene/s2.jpg" alt="" decoding="async"><img src="img/scene/s3.jpg" alt="" decoding="async"><img src="img/scene/s4.jpg" alt="" decoding="async"><img src="img/scene/s1.jpg" alt="" decoding="async"><img src="img/scene/s2.jpg" alt="" decoding="async"><img src="img/scene/s3.jpg" alt="" decoding="async"><img src="img/scene/s4.jpg" alt="" decoding="async"></div></div>
   <div class="story-in">
     <h2>一年のはじまりに<br><em>健康という福</em>を</h2>
     <p class="tx">新しい一年を、笑顔で、元気に過ごしていただきたい。そんな想いを込めて、私たちは毎年、福袋をお届けしています。</p>
