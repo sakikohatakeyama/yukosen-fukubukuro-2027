@@ -42,7 +42,7 @@ rep('<a href="#bronze"><span>ブロンズ</span><b class="num">10<span class="cm
 TH = '<div class="ph ph-sp"><span>福袋<br>スペシャル</span><small>画像準備中</small></div>'
 tile = lambda href: f'<a class="ltile" href="{href}">{TH}<p class="lt-nm">福袋スペシャル</p><p class="lt-pr"><span class="num">5<span class="cm">,</span>000</span>円<small>(税込)</small></p><p class="lt-n">5点入り</p></a>'
 s = re.sub(r'(<a class="ltile" href="#bronze">.*?</a>)', lambda m: m.group(1) + '\n    ' + tile('#special'), s, count=1)
-s = re.sub(r'(<a class="ltile" href="' + re.escape(URL['bronze']) + r'"><div class="ph"><img src="img/thumb_bronze.jpg".*?</a>)', lambda m: m.group(1) + '\n    ' + tile(URL['special']), s, count=1)
+s = re.sub(r'(<a class="ltile" href="' + re.escape(URL['bronze']) + r'"><div class="ph"><img src="img/thumb_bronze.jpg[^"]*".*?</a>)', lambda m: m.group(1) + '\n    ' + tile(URL['special']), s, count=1)
 assert s.count('福袋スペシャル</p>') == 2
 
 # 中身くらべ表：列追加
@@ -82,19 +82,19 @@ SEC = f'''<!-- SPECIAL -->
     <p class="contents-hd">気になるセットの内容は？<span>全<b class="num">5</b>点</span></p>
     <ul class="items">
       <li class="it tall">
-        <div class="it-ph"><img src="img/item/bottle_aji.jpg" alt="優光泉 600mlボトル" loading="lazy"><span class="it-aji">味が選べる</span><span class="it-q">×<b class="num">1</b>本</span></div>
+        <div class="it-ph"><img src="img/item/bottle_aji.jpg?v=hq" alt="優光泉 600mlボトル" loading="lazy"><span class="it-aji">味が選べる</span><span class="it-q">×<b class="num">1</b>本</span></div>
         <h4>優光泉 600ml<small>ボトル</small></h4>
         <p>まろやかな甘さが人気。フルーツや野菜本来の甘味を生かした素朴な味のロングセラーです。</p>
         <button type="button" class="it-more">アイテムの詳細</button>
       </li>
       <li class="it">
-        <div class="it-ph"><img src="img/item/pocket.jpg" alt="ポケット優光泉15包入り" loading="lazy"><span class="it-aji">味が選べる</span><span class="it-q">×<b class="num">1</b>箱</span></div>
+        <div class="it-ph"><img src="img/item/pocket.jpg?v=hq" alt="ポケット優光泉15包入り" loading="lazy"><span class="it-aji">味が選べる</span><span class="it-q">×<b class="num">1</b>箱</span></div>
         <h4>ポケット優光泉<small>15包入り</small></h4>
         <p>1回に飲む量がわかりやすい個包装タイプ。会社や旅行にも持ち歩きやすい！</p>
         <button type="button" class="it-more">アイテムの詳細</button>
       </li>
       <li class="it">
-        <div class="it-ph"><img src="img/item/jelly6.jpg" alt="酵素ゼリー6包入り" loading="lazy"><span class="it-aji ora">置き換えに</span><span class="it-q">×<b class="num">1</b>袋</span></div>
+        <div class="it-ph"><img src="img/item/jelly6.jpg?v=hq" alt="酵素ゼリー6包入り" loading="lazy"><span class="it-aji ora">置き換えに</span><span class="it-q">×<b class="num">1</b>袋</span></div>
         <h4>酵素ゼリー<small>6包入り</small></h4>
         <p>1包ずつ食べきりやすい個包装の酵素ゼリー。食事の置き換えやおやつにぴったりです。</p>
         <button type="button" class="it-more">アイテムの詳細</button>
