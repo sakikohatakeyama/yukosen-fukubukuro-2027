@@ -94,7 +94,7 @@ SEC = f'''<!-- SPECIAL -->
         <button type="button" class="it-more">アイテムの詳細</button>
       </li>
       <li class="it">
-        <div class="it-ph"><img src="img/item/jelly6.jpg?v=hq" alt="酵素ゼリー6包入り" loading="lazy"><span class="it-aji ora">置き換えに</span><span class="it-q">×<b class="num">1</b>袋</span></div>
+        <div class="it-ph"><img src="img/item/jelly6.jpg?v=hq2" alt="酵素ゼリー6包入り" loading="lazy"><span class="it-aji ora">置き換えに</span><span class="it-q">×<b class="num">1</b>袋</span></div>
         <h4>酵素ゼリー<small>6包入り</small></h4>
         <p>1包ずつ食べきりやすい個包装の酵素ゼリー。食事の置き換えやおやつにぴったりです。</p>
         <button type="button" class="it-more">アイテムの詳細</button>
