@@ -276,6 +276,7 @@ span.cm{display:inline!important;font-size:.72em!important;margin:0 .02em!import
 /* ---------- sticky bottom nav ---------- */
 
 .foot{text-align:center;font-size:12px;color:#7a6a5a;padding:24px 16px}
+.shopnav+.foot{padding-top:12px}
 
 @media (min-width:751px){
   body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='20' viewBox='0 0 40 20'%3E%3Ccircle cx='20' cy='-10' r='18.9' fill='%23d42a1d' stroke='%23dc3d2f' stroke-width='1'/%3E%3Ccircle cx='20' cy='-10' r='14.8' fill='none' stroke='%23dc3d2f' stroke-width='1'/%3E%3Ccircle cx='20' cy='-10' r='10.0' fill='none' stroke='%23dc3d2f' stroke-width='1'/%3E%3Ccircle cx='20' cy='-10' r='5.2' fill='none' stroke='%23dc3d2f' stroke-width='1'/%3E%3Ccircle cx='0' cy='0' r='18.9' fill='%23d42a1d' stroke='%23dc3d2f' stroke-width='1'/%3E%3Ccircle cx='0' cy='0' r='14.8' fill='none' stroke='%23dc3d2f' stroke-width='1'/%3E%3Ccircle cx='0' cy='0' r='10.0' fill='none' stroke='%23dc3d2f' stroke-width='1'/%3E%3Ccircle cx='0' cy='0' r='5.2' fill='none' stroke='%23dc3d2f' stroke-width='1'/%3E%3Ccircle cx='40' cy='0' r='18.9' fill='%23d42a1d' stroke='%23dc3d2f' stroke-width='1'/%3E%3Ccircle cx='40' cy='0' r='14.8' fill='none' stroke='%23dc3d2f' stroke-width='1'/%3E%3Ccircle cx='40' cy='0' r='10.0' fill='none' stroke='%23dc3d2f' stroke-width='1'/%3E%3Ccircle cx='40' cy='0' r='5.2' fill='none' stroke='%23dc3d2f' stroke-width='1'/%3E%3Ccircle cx='20' cy='10' r='18.9' fill='%23d42a1d' stroke='%23dc3d2f' stroke-width='1'/%3E%3Ccircle cx='20' cy='10' r='14.8' fill='none' stroke='%23dc3d2f' stroke-width='1'/%3E%3Ccircle cx='20' cy='10' r='10.0' fill='none' stroke='%23dc3d2f' stroke-width='1'/%3E%3Ccircle cx='20' cy='10' r='5.2' fill='none' stroke='%23dc3d2f' stroke-width='1'/%3E%3Ccircle cx='0' cy='20' r='18.9' fill='%23d42a1d' stroke='%23dc3d2f' stroke-width='1'/%3E%3Ccircle cx='0' cy='20' r='14.8' fill='none' stroke='%23dc3d2f' stroke-width='1'/%3E%3Ccircle cx='0' cy='20' r='10.0' fill='none' stroke='%23dc3d2f' stroke-width='1'/%3E%3Ccircle cx='0' cy='20' r='5.2' fill='none' stroke='%23dc3d2f' stroke-width='1'/%3E%3Ccircle cx='40' cy='20' r='18.9' fill='%23d42a1d' stroke='%23dc3d2f' stroke-width='1'/%3E%3Ccircle cx='40' cy='20' r='14.8' fill='none' stroke='%23dc3d2f' stroke-width='1'/%3E%3Ccircle cx='40' cy='20' r='10.0' fill='none' stroke='%23dc3d2f' stroke-width='1'/%3E%3Ccircle cx='40' cy='20' r='5.2' fill='none' stroke='%23dc3d2f' stroke-width='1'/%3E%3Ccircle cx='20' cy='30' r='18.9' fill='%23d42a1d' stroke='%23dc3d2f' stroke-width='1'/%3E%3Ccircle cx='20' cy='30' r='14.8' fill='none' stroke='%23dc3d2f' stroke-width='1'/%3E%3Ccircle cx='20' cy='30' r='10.0' fill='none' stroke='%23dc3d2f' stroke-width='1'/%3E%3Ccircle cx='20' cy='30' r='5.2' fill='none' stroke='%23dc3d2f' stroke-width='1'/%3E%3C/svg%3E");background-size:96px 48px;background-attachment:fixed}
@@ -285,8 +286,8 @@ span.cm{display:inline!important;font-size:.72em!important;margin:0 .02em!import
 /* ---------- header / menu ---------- */
 .hd{position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;background:#fff;padding:8px 10px 8px 12px;border-bottom:2px solid var(--red);height:52px}
 .hd-logo img{height:34px;width:auto}
-.shopnav{background:#fff;border-bottom:1px solid #eadfcf}
-.shopnav ul{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;list-style:none;margin:0;padding:8px 10px}
+.shopnav{border-top:1px solid #e6d9c6;margin-top:8px}
+.shopnav ul{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;list-style:none;margin:0;padding:16px 10px 0}
 .shopnav a{display:block;font-size:12px;color:var(--ink);text-decoration:none;white-space:nowrap;line-height:1.6}
 .shopnav a::before{content:"▸";margin-right:3px;font-size:9px;color:var(--red);vertical-align:1px}
 @media(hover:hover){.shopnav a:hover{color:var(--red);text-decoration:underline}}
@@ -442,9 +443,6 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
   <a class="hd-logo" href="https://www.rakuten.co.jp/danjiki-dojo/" target="_top"><img src="img/logo.jpg" alt="断食道場ショップ トップページへ" width="600" height="98"></a>
   <button class="hb" id="hb" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="spmenu"><span></span><span></span><span></span></button>
 </div>
-<!--RAKUTEN-NAV-->
-<nav class="shopnav" aria-label="ショップメニュー"><ul><li><a href="https://www.rakuten.co.jp/danjiki-dojo/" target="_top">HOME</a></li><li><a href="https://item.rakuten.co.jp/danjiki-dojo/c/0000000194/" target="_top">商品一覧</a></li><li><a href="https://www.rakuten.co.jp/danjiki-dojo/info.html" target="_top">会社概要</a></li><li><a href="https://www.rakuten.co.jp/danjiki-dojo/info2.html" target="_top">お支払い・配送方法</a></li><li><a href="https://www.rakuten.co.jp/danjiki-dojo/news.html" target="_top">メルマガ</a></li><li><a href="https://review.rakuten.co.jp/rd/0_235929_235929_0/" target="_top">お客様の声</a></li><li><a href="https://www.rakuten.ne.jp/gold/danjiki-dojo/faq_pc.html" target="_top">よくあるご質問</a></li></ul></nav>
-<!--/RAKUTEN-NAV-->
 <nav class="spmenu" id="spmenu" aria-label="ページ内メニュー">
   <p class="spmenu-ttl">MENU</p>
   <ul><li><a href="#lineup">福袋ラインナップ</a></li><li><a href="#cmp">3つの福袋 中身くらべ</a></li><li><a href="#gold">福袋ゴールド</a></li><li><a href="#silver">福袋シルバー</a></li><li><a href="#bronze">福袋ブロンズ</a></li><li><a href="#voice">お客様の声</a></li><li><a href="#notice">ご購入前にご確認ください</a></li></ul>
@@ -756,6 +754,9 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
 </section>
 
 
+<!--RAKUTEN-NAV-->
+<nav class="shopnav" aria-label="ショップメニュー"><ul><li><a href="https://www.rakuten.co.jp/danjiki-dojo/" target="_top">HOME</a></li><li><a href="https://item.rakuten.co.jp/danjiki-dojo/c/0000000194/" target="_top">商品一覧</a></li><li><a href="https://www.rakuten.co.jp/danjiki-dojo/info.html" target="_top">会社概要</a></li><li><a href="https://www.rakuten.co.jp/danjiki-dojo/info2.html" target="_top">お支払い・配送方法</a></li><li><a href="https://www.rakuten.co.jp/danjiki-dojo/news.html" target="_top">メルマガ</a></li><li><a href="https://review.rakuten.co.jp/rd/0_235929_235929_0/" target="_top">お客様の声</a></li><li><a href="https://www.rakuten.ne.jp/gold/danjiki-dojo/faq_pc.html" target="_top">よくあるご質問</a></li></ul></nav>
+<!--/RAKUTEN-NAV-->
 <p class="foot">© 優光泉</p>
 </div>
 
