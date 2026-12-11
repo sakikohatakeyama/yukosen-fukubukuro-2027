@@ -14,11 +14,8 @@ def rep(old, new, count=1):
 JISHA_TOP = '#'
 URL = {'gold': '#', 'silver': '#', 'bronze': '#', 'special': '#'}
 
-# 楽天のショップメニュー（会社概要など）→ 自社サイトのメニューに差し替え
-JISHA_NAV = [('HOME', 'https://www.danjiki-net.jp/'), ('商品一覧', 'https://www.danjiki-net.jp/Page/item_list.aspx'), ('会社概要', 'https://www.erika-kouso.com/company.html'), ('お支払い・送料について', 'https://www.danjiki-net.jp/Page/shiharai.aspx'), ('よくある質問', 'https://www.danjiki-net.jp/Page/faq.aspx'), ('お問い合わせ', 'https://www.danjiki-net.jp/Form/Inquiry/InquiryInput.aspx'), ('特定商取引法に基づく表示', 'https://www.danjiki-net.jp/Page/tokuteisho.aspx')]
-jnav = '<nav class="shopnav" aria-label="ショップメニュー"><ul>' + ''.join(f'<li><a href="{u}" target="_top">{t}</a></li>' for t, u in JISHA_NAV) + '</ul></nav>\n'
-s, n = re.subn(r'<!--RAKUTEN-NAV-->.*?<!--/RAKUTEN-NAV-->\n', lambda _: jnav, s, flags=re.S)
-assert n == 1
+# 楽天のショップメニュー（会社概要など）は自社版では外す
+s = re.sub(r'<!--RAKUTEN-NAV-->.*?<!--/RAKUTEN-NAV-->\n', '', s, flags=re.S)
 
 # 楽天リンク → 自社リンク
 s = s.replace('https://www.rakuten.co.jp/danjiki-dojo/', JISHA_TOP)
