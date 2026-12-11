@@ -285,6 +285,11 @@ span.cm{display:inline!important;font-size:.72em!important;margin:0 .02em!import
 /* ---------- header / menu ---------- */
 .hd{position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;background:#fff;padding:8px 10px 8px 12px;border-bottom:2px solid var(--red);height:52px}
 .hd-logo img{height:34px;width:auto}
+.shopnav{background:#fff;border-bottom:1px solid #eadfcf}
+.shopnav ul{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;list-style:none;margin:0;padding:8px 10px}
+.shopnav a{display:block;font-size:12px;color:var(--ink);text-decoration:none;white-space:nowrap;line-height:1.6}
+.shopnav a::before{content:"▸";margin-right:3px;font-size:9px;color:var(--red);vertical-align:1px}
+@media(hover:hover){.shopnav a:hover{color:var(--red);text-decoration:underline}}
 .hb{width:40px;height:40px;border:0;background:var(--red);border-radius:6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;cursor:pointer}
 .hb span{display:block;width:20px;height:2px;background:#fff;border-radius:2px;transition:transform .25s,opacity .25s}
 .hb[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}

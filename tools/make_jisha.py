@@ -14,6 +14,9 @@ def rep(old, new, count=1):
 JISHA_TOP = '#'
 URL = {'gold': '#', 'silver': '#', 'bronze': '#', 'special': '#'}
 
+# 楽天のショップメニュー（会社概要など）は自社版では外す
+s = re.sub(r'<!--RAKUTEN-NAV-->.*?<!--/RAKUTEN-NAV-->\n', '', s, flags=re.S)
+
 # 楽天リンク → 自社リンク
 s = s.replace('https://www.rakuten.co.jp/danjiki-dojo/', JISHA_TOP)
 s = s.replace('https://item.rakuten.co.jp/danjiki-dojo/2021f_3/', URL['gold'])
