@@ -14,8 +14,11 @@ def rep(old, new, count=1):
 JISHA_TOP = '#'
 URL = {'gold': '#', 'silver': '#', 'bronze': '#', 'special': '#'}
 
-# 楽天のショップメニュー（会社概要など）は自社版では外す
-s = re.sub(r'<!--RAKUTEN-NAV-->.*?<!--/RAKUTEN-NAV-->\n', '', s, flags=re.S)
+# 楽天のショップメニュー（会社概要など）→ 自社サイトのメニューに差し替え
+JISHA_NAV = [('HOME', 'https://www.danjiki-net.jp/'), ('商品一覧', 'https://www.danjiki-net.jp/Page/item_list.aspx'), ('会社概要', 'https://www.erika-kouso.com/company.html'), ('お支払い・送料について', 'https://www.danjiki-net.jp/Page/shiharai.aspx'), ('よくある質問', 'https://www.danjiki-net.jp/Page/faq.aspx'), ('お問い合わせ', 'https://www.danjiki-net.jp/Form/Inquiry/InquiryInput.aspx'), ('特定商取引法に基づく表示', 'https://www.danjiki-net.jp/Page/tokuteisho.aspx')]
+jnav = '<nav class="shopnav" aria-label="ショップメニュー"><ul>' + ''.join(f'<li><a href="{u}" target="_top">{t}</a></li>' for t, u in JISHA_NAV) + '</ul></nav>\n'
+s, n = re.subn(r'<!--RAKUTEN-NAV-->.*?<!--/RAKUTEN-NAV-->\n', lambda _: jnav, s, flags=re.S)
+assert n == 1
 
 # 楽天リンク → 自社リンク
 s = s.replace('https://www.rakuten.co.jp/danjiki-dojo/', JISHA_TOP)
@@ -46,7 +49,7 @@ assert s.count('福袋スペシャル</p>') == 2
 rep('<th class="h-b">ブロンズ</th></tr>', '<th class="h-b">ブロンズ</th><th class="h-sp">スペシャル</th></tr>')
 SP = {'優光泉 600ml<small>ボトル</small>': '<td class="o"><b class="num">1</b>本</td>',
       'ポケット優光泉<small>15包入り</small>': '<td class="o"><b class="num">1</b>箱</td>',
-      '酵素ゼリー<small>6包入り</small>': '<td class="o"><b class="num">1</b>箱</td>'}
+      '酵素ゼリー<small>6包入り</small>': '<td class="o"><b class="num">1</b>袋</td>'}
 def addcol(m):
     row = m.group(0)
     if 'class="sum"' in row:
@@ -91,7 +94,7 @@ SEC = f'''<!-- SPECIAL -->
         <button type="button" class="it-more">アイテムの詳細</button>
       </li>
       <li class="it">
-        <div class="it-ph"><img src="img/item/jelly6.jpg" alt="酵素ゼリー6包入り" loading="lazy"><span class="it-aji ora">置き換えに</span><span class="it-q">×<b class="num">1</b>箱</span></div>
+        <div class="it-ph"><img src="img/item/jelly6.jpg" alt="酵素ゼリー6包入り" loading="lazy"><span class="it-aji ora">置き換えに</span><span class="it-q">×<b class="num">1</b>袋</span></div>
         <h4>酵素ゼリー<small>6包入り</small></h4>
         <p>1包ずつ食べきりやすい個包装の酵素ゼリー。食事の置き換えやおやつにぴったりです。</p>
         <button type="button" class="it-more">アイテムの詳細</button>
