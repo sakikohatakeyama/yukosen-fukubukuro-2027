@@ -197,14 +197,6 @@ span.cm{display:inline!important;font-size:.72em!important;margin:0 .02em!import
 .aji-top{margin:28px 0 0}
 .aji-box-sm{margin-top:6px;font-size:10.5px;color:#8a7d70}
 .it-em{color:#b0281e;font-weight:700}
-.cmp-launch-wrap{margin:28px 0 0;text-align:center}
-.cmp-launch{position:relative;display:block;width:100%;padding:16px 12px 14px;border:0;border-radius:12px;background:linear-gradient(180deg,#e0261b,#b90f0a);color:#fff;font:inherit;cursor:pointer;box-shadow:0 4px 0 #7d0a06;text-align:center}
-.cmp-launch:active{transform:translateY(3px);box-shadow:0 1px 0 #7d0a06}
-.cl-ttl{display:block;font-size:20px;font-weight:900;letter-spacing:.06em}
-.cl-sub{display:block;margin-top:4px;font-size:12px;opacity:.9;line-height:1.5}
-.cl-tap{display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:6px 16px;border-radius:20px;background:#fff;color:var(--red);font-size:13px;font-weight:900;animation:clPulse 1.8s ease-in-out infinite}
-.cl-tap::after{content:"";border-left:7px solid var(--red);border-top:5px solid transparent;border-bottom:5px solid transparent}
-@keyframes clPulse{0%,100%{box-shadow:0 0 0 0 rgba(255,255,255,.7)}50%{box-shadow:0 0 0 7px rgba(255,255,255,0)}}
 .pop-modal{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:12px}
 .pop-modal[hidden]{display:none}
 .pop-bg{position:absolute;inset:0;background:rgba(30,10,5,.65)}
@@ -213,28 +205,50 @@ span.cm{display:inline!important;font-size:.72em!important;margin:0 .02em!import
 .pop-modal{padding:8px}
 .pop-box{max-width:520px;max-height:96vh;max-height:96dvh}
 .pop-box .cmp-ttl{font-size:16px;padding:6px;background:var(--red)}
+.cmp-wrap .cmp-ttl{font-size:17px;padding:7px;background:var(--red)}
 .pop-close{top:-2px;width:34px;height:34px;font-size:24px}
 .pop-box .cmp thead th{padding:4px 2px;font-size:12.5px}
+.cmp-wrap .cmp thead th{padding:4px 2px;font-size:12.5px}
 .pop-box .cmp thead th:first-child{background:#fff}
+.cmp-wrap .cmp thead th:first-child{background:#fff}
 .pop-box .cmp tbody th,.pop-box .cmp tbody td{padding-top:2px;padding-bottom:2px;border-bottom:1px solid #e9dcc4}
+.cmp-wrap .cmp tbody th,.cmp-wrap .cmp tbody td{padding-top:2px;padding-bottom:2px;border-bottom:1px solid #e9dcc4}
 .pop-box .cmp tbody tr:not(.sum):not(.cnt):nth-child(even) th,.pop-box .cmp tbody tr:not(.sum):not(.cnt):nth-child(even) td{background:#fcf7ee}
+.cmp-wrap .cmp tbody tr:not(.sum):not(.cnt):nth-child(even) th,.cmp-wrap .cmp tbody tr:not(.sum):not(.cnt):nth-child(even) td{background:#fcf7ee}
 .pop-box .cmp td{border-left:1px solid #e9dcc4}
+.cmp-wrap .cmp td{border-left:1px solid #e9dcc4}
 .pop-box .cmp td:nth-child(2){box-shadow:inset 0 0 0 999px rgba(217,178,90,.10)}
+.cmp-wrap .cmp td:nth-child(2){box-shadow:inset 0 0 0 999px rgba(217,178,90,.10)}
 .pop-box .cmp td:nth-child(3){box-shadow:inset 0 0 0 999px rgba(138,147,156,.10)}
+.cmp-wrap .cmp td:nth-child(3){box-shadow:inset 0 0 0 999px rgba(138,147,156,.10)}
 .pop-box .cmp td:nth-child(4){box-shadow:inset 0 0 0 999px rgba(201,138,90,.10)}
+.cmp-wrap .cmp td:nth-child(4){box-shadow:inset 0 0 0 999px rgba(201,138,90,.10)}
 .pop-box .cmp td:nth-child(5){box-shadow:inset 0 0 0 999px rgba(204,0,0,.06)}
+.cmp-wrap .cmp td:nth-child(5){box-shadow:inset 0 0 0 999px rgba(204,0,0,.06)}
 .pop-box .cmp td.o b{font-size:18px}
+.cmp-wrap .cmp td.o b{font-size:18px}
 .pop-box .cmp td.x{color:#d3c7b4}
+.cmp-wrap .cmp td.x{color:#d3c7b4}
 .pop-box .cimg{flex-basis:32px;height:32px}
+.cmp-wrap .cimg{flex-basis:32px;height:32px}
 .pop-box .cimg img{max-width:32px;max-height:32px}
+.cmp-wrap .cimg img{max-width:32px;max-height:32px}
 .pop-box .cnm{font-size:12.5px;line-height:1.2}
+.cmp-wrap .cnm{font-size:12.5px;line-height:1.2}
 .pop-box .cnm small{font-size:10px}
+.cmp-wrap .cnm small{font-size:10px}
 .pop-box .cnm .aji{display:none}
+.cmp-wrap .cnm .aji{display:none}
 .pop-box .cmp tr.sum th,.pop-box .cmp tr.sum td{border-top:2px solid #d8b25a;padding-top:3px;padding-bottom:3px}
+.cmp-wrap .cmp tr.sum th,.cmp-wrap .cmp tr.sum td{border-top:2px solid #d8b25a;padding-top:3px;padding-bottom:3px}
 .pop-box .cmp tr.cnt th,.pop-box .cmp tr.cnt td{padding-top:3px;padding-bottom:3px}
+.cmp-wrap .cmp tr.cnt th,.cmp-wrap .cmp tr.cnt td{padding-top:3px;padding-bottom:3px}
 .pop-box .cmp tr.cnt td b{font-size:17px}
+.cmp-wrap .cmp tr.cnt td b{font-size:17px}
 .pop-box .cmp-note{padding:6px 10px 8px;font-size:9.5px;line-height:1.5}
+.cmp-wrap .cmp-note{padding:6px 10px 8px;font-size:9.5px;line-height:1.5}
 .pop-box .cmp-note p+p{margin-top:2px}
+.cmp-wrap .cmp-note p+p{margin-top:2px}
 .pop-close{position:absolute;top:2px;right:4px;z-index:2;width:38px;height:38px;border:0;background:none;color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .cmp-note{margin:0;padding:10px 12px 16px;font-size:10px;line-height:1.6;color:#5a4a3c}
 .cmp-note p+p{margin-top:4px}
@@ -497,17 +511,7 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
   </div>
 
   <div class="aji-box aji-top"><p class="aji-box-ttl">福袋でもお味が選べます！</p><p class="aji-box-tx"><b>600mlボトル</b>と<b>ポケット優光泉15包</b>は<br>お好きな味をお選びいただけます。</p><div class="aji-box-ph"><img src="img/aji_bottles.jpg?v=hq" alt="優光泉600mlボトル 4種類の味" loading="lazy"><img src="img/aji_boxes.jpg?v=hq" alt="ポケット優光泉15包 4種類の味" loading="lazy"></div><p class="aji-box-sub">＼ 選べるお味はこの4種類 ／</p><ul class="aji-pills"><li class="p1">スタンダード</li><li class="p2">梅</li><li class="p3">ザクローズ</li><li class="p4">ミカン</li></ul><p class="aji-box-warn">ブロンズはポケット優光泉15包が入らないため、<br>味をお選びいただけるのは<b>600mlボトルのみ</b>です。</p></div>
-  <div class="cmp-launch-wrap" id="cmp-top">
-    <button type="button" class="cmp-launch" data-open="cmpModal">
-      <span class="cl-ttl">3つの福袋 中身くらべ</span>
-      <span class="cl-sub">ゴールド・シルバー・ブロンズの中身を<br>ひと目でくらべられます</span>
-      <span class="cl-tap">タップして表を見る</span>
-    </button>
-  </div>
-  <div class="pop-modal" id="cmpModal" role="dialog" aria-modal="true" aria-label="3つの福袋 中身くらべ" hidden>
-    <div class="pop-bg" data-close></div>
-    <div class="pop-box">
-      <button type="button" class="pop-close" data-close aria-label="閉じる">×</button>
+  <div class="cmp-wrap" id="cmp-top">
   <div class="cmp" id="cmp">
     <p class="cmp-ttl">3つの福袋 中身くらべ</p>
     <table>
@@ -533,7 +537,6 @@ h2,h3,h4,.cmp-ttl,.cmp thead th,.lt-nm,.bag-lead,.bag-hd p,.fv-term .t1,.pr-off,
       <p>※ポケット優光泉10包は、5種お試しセットです！スタンダード・梅・濃縮和漢発酵・ザクローズ・ミカンが2包ずつ。お味を試しやすいセットです。</p>
     </div>
   </div>
-    </div>
   </div>
 </section>
 
@@ -831,7 +834,6 @@ ms.forEach(function(m){document.body.appendChild(m);
  m.querySelectorAll('[data-close]').forEach(function(b){b.addEventListener('click',function(){m.hidden=true;document.body.style.overflow='';});});});
 function op(id){var m=document.getElementById(id);if(!m)return;m.hidden=false;document.body.style.overflow='hidden';var bx=m.querySelector('.pop-box');if(bx)bx.scrollTop=0;}
 document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){op(b.getAttribute('data-open'));});});
-document.querySelectorAll('a[href="#cmp"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var t=document.getElementById('cmp-top');if(t)t.scrollIntoView({block:'center'});setTimeout(function(){op('cmpModal');},250);});});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')ms.forEach(function(m){m.hidden=true;});document.body.style.overflow='';});})();
 </script>
 <div class="pop-modal" id="itemModal" role="dialog" aria-modal="true" aria-label="アイテムの詳細" hidden>

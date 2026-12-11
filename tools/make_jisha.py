@@ -133,6 +133,13 @@ CSS = '''
 .cmp .cimg{flex-basis:24px}.cmp .cimg img{max-width:24px;max-height:32px}
 .cmp td.o{font-size:11px}.cmp td.o b{font-size:17px}
 .cmp tr.sum td{font-size:10px}.cmp tr.sum td b{display:block;font-size:13px}
+.cmp-wrap .cmp thead th{font-size:11px;letter-spacing:0;padding:4px 1px}
+.cmp-wrap .cmp thead th:first-child{width:36%}
+.cmp-wrap .cimg{flex-basis:24px;height:28px}.cmp-wrap .cimg img{max-width:24px;max-height:28px}
+.cmp-wrap .cnm{font-size:11.5px}
+.cmp-wrap .cmp td.o b{font-size:16px}
+.cmp-wrap .cmp tr.sum td{font-size:9.5px}
+.cmp-wrap .cmp tr.cnt td b{font-size:15px}
 .fv-prices{grid-template-columns:repeat(4,1fr);gap:1.2cqw}
 .fv-prices b{font-size:5cqw}
 .fv-prices span{font-size:2.7cqw}
